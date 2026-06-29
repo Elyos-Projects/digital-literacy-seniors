@@ -1,6 +1,6 @@
 # TASKS — digital-literacy-seniors (open digital-literacy & scam-awareness curriculum for older adults)
 
-> Status: Draft · Version: 0.1.0 · Last updated: 2026-06-28 · Owner: TBD (maintainer) · Lane: donated
+> Status: Draft · Version: 0.2.0 · Last updated: 2026-06-29 · Owner: TBD (maintainer) · Lane: donated
 
 ## How these tasks map to Elyos
 
@@ -40,9 +40,12 @@ checked, any divergence decision).
 
 **HIGH-risk rule (scam/fraud, money, health/gov tasks):** the module **cannot merge or ship**
 without a complete `expertSignoff` (name, credential, scope, date, PR #, commit SHA) from the
-relevant credentialed expert, **plus** "not advice" framing present, jurisdiction-aware reporting
-links verified, and the **no-exploitable-behaviour** checklist passed. Enforced by the risk-tier CI
-gate. These tasks therefore depend on `dls-expert-014` (expert secured + protocol).
+relevant credentialed expert — whose `name` must differ from both `reviewedBy` and `approvedBy` —
+**plus** "not advice" framing present, jurisdiction-aware reporting links **and `scamPatterns`
+entries** verified, the **link-freshness check** green, and the **no-exploitable-behaviour**
+checklist passed. The **scam-recognition pre/post quiz is itself high-risk content** and passes the
+same expert gate. Enforced by the risk-tier CI gate. These tasks therefore depend on
+`dls-expert-014` (expert secured + bounded review rubric + protocol).
 
 **Sequencing rule (M0):** ADR #1 (content format) is decided in **dls-arch-001 before** the content
 schema (`dls-data-002`) and any authoring are finalised; until then the schema is provisional and
@@ -54,10 +57,10 @@ format-agnostic.
 
 | ID | Title | Type | Size | Risk | Deliverable | Depends on | Reviewer |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| dls-arch-001 | ADRs: content format (decide first), UI framework, SW tooling + precache, multi-format pipeline, reporting-links model, readability tooling | design-spec | small | low | document | — | maintainer |
-| dls-data-002 | Curriculum-unit schema + provenance/review-log + risk-tier/expert-signoff fields | data | small | low | dataset | dls-arch-001 | maintainer, content |
-| dls-site-003 | Accessible offline-capable PWA skeleton (senior-usability defaults, text-size/contrast control) | code | medium | low | pr | dls-arch-001 | maintainer, a11y |
-| dls-ci-004 | CI gates: lint, type, unit, axe a11y, readability, citation lint, risk-tier/expert gate, no-telemetry+affiliate audit, offline smoke E2E | code | medium | low | pr | dls-site-003 | maintainer |
+| dls-arch-001 | ADRs: content format (decide first), UI framework, SW tooling + precache, multi-format pipeline, reporting-links/`scamPatterns`/`terms` model, readability tooling, **abstracted-UI-diagram decision (ADR #7), currency model (ADR #8)** | design-spec | small | low | document | — | maintainer |
+| dls-data-002 | Curriculum-unit schema + provenance/review-log + risk-tier/expert-signoff fields + **currency fields (`uiSurfaces`, `vendorStepsUrl`, `reviewByDate`/`staleAfter`), `claudeAssisted`, and `scamPatterns`/`terms` refs** | data | small | low | dataset | dls-arch-001 | maintainer, content |
+| dls-site-003 | Accessible offline-capable PWA skeleton (senior-usability defaults, text-size/contrast control, **visible "guidance last checked" stamp**) | code | medium | low | pr | dls-arch-001 | maintainer, a11y |
+| dls-ci-004 | CI gates: lint, type, unit, axe a11y, readability, citation lint, **link-freshness check**, risk-tier/expert gate, no-telemetry+affiliate audit, offline smoke E2E | code | medium | low | pr | dls-site-003 | maintainer |
 | dls-content-005 | Sample low-risk module "Device Basics", source-cited, plain-language | writing | small | low | document | dls-data-002 | content |
 
 **Acceptance criteria — key tasks**
@@ -65,23 +68,31 @@ format-agnostic.
 - **dls-arch-001 (ADRs):**
   - ADR #1 **content format (MDX vs JSON) decided first**; remaining ADRs (UI framework with
     i18n/RTL support as input, SW tooling + precache budget/eviction + content-version manifest,
-    multi-format pipeline, reporting-links data model + refresh cadence, readability metric +
-    Grade-6 target/Grade-8 ceiling) recorded with rationale and trade-offs.
+    multi-format pipeline, reporting-links data model + refresh cadence — shared by `scamPatterns`
+    and `terms`, readability metric + Grade-6 target/Grade-8 ceiling, **ADR #7 abstracted/redrawn UI
+    diagrams vs. screenshots, and ADR #8 the currency model — `uiSurfaces`/`vendorStepsUrl`
+    link-checking, per-unit `reviewByDate`/`staleAfter`, and the "last checked" stamp**) recorded
+    with rationale and trade-offs.
   - Each ADR notes its impact on accessibility, offline behaviour, and licence posture.
 - **dls-data-002 (curriculum schema):**
   - Captures `id`, localized `title`, `audience[]`, **`riskTier`**, `objectives[]`, `sections`,
-    optional `reportingLinks`, **`notAdviceFraming`**, `sources[]` (org/title/url/retrievedDate/
-    sourceLicense), `reviewStatus`, `reviewedBy`, `approvedBy` (distinct), optional **`expertSignoff`**
-    (name/credential/scope/date/pr/sha), `reviewLogRef`, `lastReviewed`, `lang`, `variant`,
-    `contentLicense`, `contentVersion`.
+    optional `reportingLinks`, **`scamPatterns`/`terms` refs**, **`uiSurfaces[]`**, **`vendorStepsUrl`**,
+    **`notAdviceFraming`**, `sources[]` (org/title/url/retrievedDate/sourceLicense), **`claudeAssisted`**,
+    `reviewStatus`, `reviewedBy`, `approvedBy` (distinct), optional **`expertSignoff`**
+    (name/credential/scope/date/pr/sha), `reviewLogRef`, `lastReviewed`, **`reviewByDate`/`staleAfter`**,
+    `lang`, `variant`, `contentLicense`, `contentVersion`.
   - Build-time validation **rejects** a unit missing required citation/review fields, a unit where
-    `approvedBy == reviewedBy`, and a `riskTier: "high"` unit lacking `expertSignoff` or with
-    `notAdviceFraming != true`.
+    `approvedBy == reviewedBy`, a `riskTier: "high"` unit lacking `expertSignoff` or with
+    `notAdviceFraming != true`, **a high unit whose `expertSignoff.name` equals `reviewedBy` or
+    `approvedBy`**, and **a unit missing `reviewByDate`**.
   - Format follows ADR #1 (lands first); schema is provisional until then.
 - **dls-ci-004 (CI gates):**
   - Fails on lint/type/unit errors, any critical axe violation, readability over the Grade-8
-    ceiling for learner text, a missing/invalid citation, a high-risk unit without `expertSignoff`,
-    and offline E2E failure.
+    ceiling for learner text, a missing/invalid citation, **a broken `vendorStepsUrl` or
+    `reportingLinks` URL (link-freshness check)**, a high-risk unit without `expertSignoff` (or whose
+    `expertSignoff.name` collides with author/approver), **a high-module locale unit missing a human
+    safety-reviewer field**, and offline E2E failure. The link-check job is wired to the SW
+    forced-refresh path.
   - **No-telemetry/no-PII/no-affiliate** check is defense-in-depth: static audit (trackers,
     analytics, PII fields, outbound commercial/affiliate links) **plus** a runtime
     network-interception E2E that fails on any unexpected outbound request; CSP `connect-src 'none'`
@@ -91,11 +102,13 @@ format-agnostic.
   - Plain-language at the Grade-6 target; jargon defined in the glossary; passes content review by
     an approver distinct from the author with a PR-tied review-log entry.
 
-**Definition of Done (M0):** ADRs recorded (content format first); curriculum schema +
-provenance/review-log + risk-tier/expert-signoff fields defined and CI-validated; installable PWA
-loads fully offline after first visit with senior-usability defaults; CI enforces
-lint/type/unit/a11y/readability/citation/risk-tier/no-telemetry+affiliate/offline gates; one
-source-cited, review-passed low-risk module renders from the schema.
+**Definition of Done (M0):** ADRs recorded (content format first; incl. ADR #7 abstracted UI
+diagrams + ADR #8 currency model); curriculum schema + provenance/review-log + risk-tier/expert-
+signoff + **currency (`uiSurfaces`/`vendorStepsUrl`/`reviewByDate`) + `scamPatterns`/`terms` refs +
+`claudeAssisted`** fields defined and CI-validated; installable PWA loads fully offline after first
+visit with senior-usability defaults and a **"guidance last checked" stamp**; CI enforces
+lint/type/unit/a11y/readability/citation/**link-freshness**/risk-tier/no-telemetry+affiliate/offline
+gates; one source-cited, review-passed low-risk module renders from the schema.
 
 ---
 
@@ -107,7 +120,7 @@ source-cited, review-passed low-risk module renders from the schema.
 | dls-content-007 | Modules: "Accounts & Passwords" + "Online-Safety Fundamentals" (updates, privacy settings) | writing | large | medium | document | dls-content-005 | content |
 | dls-feat-008 | Multi-format pipeline: facilitator guide + slide deck + print + large-print per module | code | large | low | pr | dls-site-003, dls-data-002 | maintainer, a11y |
 | dls-a11y-009 | WCAG 2.2 AA hardening + senior-usability checklist + manual assistive-tech audit | code | medium | low | pr | dls-site-003, dls-feat-008 | a11y |
-| dls-content-010 | Glossary of plain-language terms (jargon → simple definitions), wired to readability gate | writing | small | low | document | dls-content-005 | content |
+| dls-content-010 | Glossary + shared `terms` data layer (canonical expert-approved safety definitions reused across modules), wired to readability gate + human plain-language check | writing | small | low | document | dls-content-005 | content |
 
 **Acceptance criteria — key tasks**
 
@@ -130,7 +143,10 @@ source-cited, review-passed low-risk module renders from the schema.
     off by the qualified accessibility reviewer.
   - **Senior-usability checklist** passes: large default type, contrast, target size/spacing,
     persistent text-size/contrast control, reduced-motion, glossary coverage, print/large-print
-    fidelity.
+    fidelity, **plus (new): the print/large-print outputs are themselves a11y-tested (reflow, paper
+    contrast, font embedding); practice activities have no time-limited or precision-dependent
+    interaction (no drag-only gestures); and learning-science pedagogy patterns ("you can't break
+    it", errorless practice, undo/escape modelling, spaced repetition) are present.**
 
 **Definition of Done (M1):** ≥ 5 low/medium modules content-complete and review-passed; facilitator
 guide + slides + print + large-print generated per module; WCAG 2.2 AA (automated + manual) +
@@ -142,29 +158,43 @@ senior-usability checklist pass with 0 critical axe issues; readability gate gre
 
 | ID | Title | Type | Size | Risk | Deliverable | Depends on | Reviewer |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| dls-expert-014 | Secure credentialed expert reviewer(s) + document the high-risk expert-review protocol | research | medium | high | document | — | maintainer, steward |
-| dls-data-011 | Reporting-links data layer (jurisdiction-keyed official scam-reporting/help channels) | data | small | high | dataset | dls-data-002, dls-arch-001 | content, expert |
+| dls-expert-014 | Secure credentialed expert reviewer(s) via institutional pipelines (AARP Fraud Watch, state APS, ACFE, AFCPE, health-literacy orgs) + write a **bounded ~2-hour review rubric/checklist** + document the high-risk expert-review protocol | research | medium | high | document | — | maintainer, steward |
+| dls-data-011 | Reporting-links **+ `scamPatterns`** data layers (jurisdiction-keyed official channels; tactic → red-flags → FTC/IC3/CISA source → `verifiedDate`) | data | small | high | dataset | dls-data-002, dls-arch-001 | content, expert |
 | dls-content-012 | Module: "Scam & Fraud Awareness" (phishing, smishing, tech-support, romance, imposter) | writing | large | high | document | dls-data-011, dls-expert-014 | content, expert |
 | dls-content-013 | Module: "Money & Shopping Online Safely" (product-neutral, not financial advice) | writing | medium | high | document | dls-data-011, dls-expert-014 | content, expert |
 | dls-content-015 | Module: "Health & Government Services Online" (telehealth/portals, not medical advice) | writing | medium | high | document | dls-data-011, dls-expert-014 | content, expert |
 
 **Acceptance criteria — key tasks**
 
-- **dls-expert-014 (secure experts + protocol):**
+- **dls-expert-014 (secure experts + rubric + protocol):**
+  - Experts are pursued via **institutional pipelines** (AARP Fraud Watch Network, state Adult
+    Protective Services, ACFE, AFCPE, health-literacy orgs) rather than relying on an individual,
+    since the entire high-risk value is blocked on them (true critical path).
   - At least the **fraud/consumer-protection expert** is secured (named, credential recorded) before
     `dls-content-012` can ship; financial-counsellor and clinical/health-literacy experts secured
     before `dls-content-013`/`dls-content-015` respectively.
+  - A **bounded review rubric/checklist** is written so sign-off is a ~2-hour scoped task (verify
+    claims vs. sources; "not advice" framing; zero exploitable-behaviour; reporting links +
+    `scamPatterns` correct), lowering the volunteer ask.
   - A written review protocol defines the credential bar, what the expert verifies, how
-    `expertSignoff` is recorded, and the re-review cadence.
+    `expertSignoff` is recorded (with `expertSignoff.name` distinct from author/approver), and the
+    re-review cadence.
   - On success, the relevant tasks gain a valid `expertSignoff`; `verifiedNeed` remains `false` until
     a *partner* is secured (a reviewing expert is not a requesting partner).
-- **dls-data-011 (reporting-links data):**
+- **dls-data-011 (reporting-links + scamPatterns data):**
   - Official reporting/help channels stored as `region → {agency, purpose, url, verifiedDate}`;
     links point to **official agencies only** (no commercial "recovery" services); each verified and
-    dated; ≥ 1 jurisdiction complete.
+    dated; ≥ 1 jurisdiction complete; **link-freshness check green**.
+  - **`scamPatterns`** stored as `{tactic, redFlags[], officialSource, jurisdiction?, verifiedDate}`
+    sourced to FTC/IC3/CISA, reviewable independently of lesson prose so a new tactic (AI-voice
+    grandparent, crypto/investment, toll/text smishing) is added at the pattern level without a
+    whole-module re-review; expert confirms each pattern.
 - **dls-content-012 (Scam & Fraud Awareness):**
   - Teaches recognition of common elder-targeted scams using **original, clearly-labelled fictional
-    fixtures** (no real brand logos/seals, no reproduced real scam messages).
+    fixtures** (no real brand logos/seals, no reproduced real scam messages); scam tactics are drawn
+    from the **`scamPatterns`** data layer so the taxonomy stays current without prose rewrites.
+  - The **scam-recognition pre/post quiz is high-risk content** and passes the expert gate (a wrong
+    answer mis-teaches a fraud-targeted learner).
   - **No exploitable-behaviour instructions** (never "grant remote access / read the code / buy gift
     cards / call the number in the message") — these appear only as red flags; reviewed against the
     guardrail.
@@ -179,10 +209,12 @@ senior-usability checklist pass with 0 critical axe issues; readability gate gre
   - Expert sign-off from the accredited financial counsellor (money) / licensed clinician or
     health-literacy professional (health-gov) recorded before ship.
 
-**Definition of Done (M2):** Credentialed expert(s) secured and protocol documented; reporting-links
-data layer live and verified for ≥ 1 jurisdiction; all three high modules pass the risk-tier CI gate
-(no merge without `expertSignoff`), carry "not advice" framing, contain zero exploitable-behaviour
-instructions, and use only original non-infringing fixtures.
+**Definition of Done (M2):** Credentialed expert(s) secured via institutional pipeline and a
+**bounded review rubric** + protocol documented; reporting-links **and `scamPatterns`** data layers
+live and verified for ≥ 1 jurisdiction with **link-freshness green**; all three high modules pass the
+risk-tier CI gate (no merge without `expertSignoff`, `expertSignoff.name` distinct from
+author/approver), carry "not advice" framing, contain zero exploitable-behaviour instructions, use
+only original non-infringing fixtures, and the **scam-recognition quiz is expert-gated**.
 
 ---
 
@@ -200,7 +232,8 @@ instructions, and use only original non-infringing fixtures.
 - **dls-i18n-016 (i18n framework):**
   - Strings externalised; locale negotiation falls back safely to English (never blank/broken safety
     text); bundled offline fonts with required glyph coverage (no runtime web-font fetch); RTL-ready
-    layout; build-time completeness check fails CI on missing keys.
+    layout; build-time completeness check fails CI on missing keys; **high-module locale units
+    require a populated human safety-reviewer field (machine translation barred from auto-merge).**
 - **dls-l10n-017 (first locale):**
   - UI + ≥ 2 core modules fully localised; translation reviewed for **safety meaning and accuracy**,
     not just fluency; derivative-licence/attribution rules respected; `contentLicense` = CC-BY-4.0.
@@ -223,7 +256,7 @@ translations re-verified for safety meaning.
 | dls-partner-020 | Secure a named partner (library/senior-centre/AAA-type body): need, segment, region, language, endorsement | research | medium | medium | document | — | maintainer, steward |
 | dls-pilot-021 | Facilitated pilot with anonymous pre/post confidence + scam-recognition instruments | research | medium | medium | document | dls-content-012, dls-a11y-009 | steward, content |
 | dls-deploy-022 | Production deployment (HTTPS, versioned cache, safety-correction refresh path) + disclaimer/branding | code | medium | low | pr | dls-a11y-009, dls-i18n-016 | maintainer, steward |
-| dls-ops-023 | Outcomes self-report process + content & reporting-link re-review cadence | maintenance | small | medium | document | dls-partner-020 | maintainer, steward |
+| dls-ops-023 | Outcomes self-report process + content/reporting-link/scam-pattern re-review cadence (currency SLA) + **Claude-assisted currency-triage maintenance job** (diff prose vs. live vendor/FTC pages, flag, draft updates for human+expert review) + auto-flag units past `reviewByDate` | maintenance | small | medium | document | dls-partner-020 | maintainer, steward |
 
 **Acceptance criteria — key tasks**
 
@@ -247,8 +280,13 @@ translations re-verified for safety meaning.
     template (partner, period, setting, **distinct learners (confirmed)**, flagged estimates,
     region/language, de-dup notes, optional anonymous aggregate pre/post) over a rolling 12-month
     window; counts distinct learners, once per period, de-duplicated across partners at roll-up.
-  - Re-review cadence defined; **reporting links re-verified on a shorter cadence** than general
-    content; stale units flagged via `lastReviewed`.
+  - Re-review cadence defined as a **committed currency SLA** per surface (reporting links / scam
+    patterns / UI steps) with an accountable owner; **reporting links and `scamPatterns` re-verified
+    on a shorter cadence** than general content; **units past `reviewByDate` auto-flagged**; a
+    **Claude-assisted currency-triage job** diffs unit prose against live vendor "official steps" and
+    FTC/IC3 advisories and drafts updates for human + expert review (never auto-merged); content is
+    structured so a **non-expert volunteer can refresh a link or scam pattern** without reopening the
+    whole module.
 
 **Definition of Done (M4):** Named partner endorsement/adoption on file (`verifiedNeed = true`); a
 facilitated pilot run with anonymous pre/post showing confidence + scam-recognition gains; production
@@ -275,6 +313,10 @@ status to "partner-adopted" rather than re-opening launch.
 | dls-ops-029 | Periodic re-validation pass vs. updated official guidance + reporting links | maintenance | medium | medium | document | Recurring; high modules re-confirmed by expert |
 | dls-sec-030 | Dependency/supply-chain audit + SRI hardening | maintenance | small | low | pr | Recurring |
 | dls-feat-031 | Native app-store wrappers (TWA/Capacitor) | code | large | low | pr | Out of launch scope |
+| dls-content-032 | Optional, dated, community-maintained "device packs" (iOS/Android tap sequences) | writing | medium | medium | document | Kept OUT of core so core currency isn't hostage to platform steps |
+| dls-feat-033 | Extract reusable "how-to-guide engine with currency-tracking" (schema + multi-format build + readability/citation gates + currency + jurisdiction-keyed data layers) | code | large | low | pr | Highest-leverage extraction; reused by sibling content projects |
+| dls-feat-034 | "Authoritative-source currency & citation" MCP server (`check_link_freshness`, `fetch_official_steps`, `latest_scam_advisories`, `verify_reporting_channel`) | code | large | medium | pr | Shared infra powering currency-by-design across Elyos how-to projects |
+| dls-content-035 | Facilitator-training mini-track ("teach the volunteer how to teach") | writing | medium | low | document | Reuses corpus with a framing layer |
 
 ---
 
@@ -286,7 +328,7 @@ Complete, schema-valid Task JSON for the first M0 task. `verifiedNeed` is `false
 ```json
 {
   "id": "dls-arch-001",
-  "title": "ADRs: content format (decide first), UI framework, SW tooling, multi-format pipeline, reporting-links model, readability tooling",
+  "title": "ADRs: content format (decide first), UI framework, SW tooling, multi-format pipeline, reporting-links/scamPatterns/terms model, readability tooling, abstracted-UI-diagram decision, currency model",
   "project": "digital-literacy-seniors",
   "type": "design-spec",
   "lane": "donated",
@@ -298,10 +340,11 @@ Complete, schema-valid Task JSON for the first M0 task. `verifiedNeed` is `false
   "tokenEstimate": "small",
   "status": "open",
   "context": "digital-literacy-seniors is an open, accessible, facilitator-ready curriculum teaching older adults device/internet basics and, critically, scam/fraud awareness. The scam/fraud, money, and health/government modules are high-risk and gate on credentialed-expert sign-off. This task records the foundational architecture decisions so the content schema and renderers can be built on a settled basis.",
-  "objective": "Record the M0 ADRs with rationale and trade-offs, deciding the content format FIRST (the schema and renderers depend on it), then the UI framework (i18n/RTL support as input), service-worker tooling + precache budget/eviction + content-version manifest, the multi-format output pipeline (web/print/large-print/plain-language/slides), the jurisdiction-keyed reporting-links data model + refresh cadence, and the readability tooling + Grade-6 target / Grade-8 hard ceiling.",
+  "objective": "Record the M0 ADRs with rationale and trade-offs, deciding the content format FIRST (the schema and renderers depend on it), then the UI framework (i18n/RTL support as input), service-worker tooling + precache budget/eviction + content-version manifest, the multi-format output pipeline (web/print/large-print/plain-language/slides), the jurisdiction-keyed reporting-links data model (shared by scamPatterns and terms) + refresh cadence, the readability tooling + Grade-6 target / Grade-8 hard ceiling, ADR #7 abstracted/redrawn UI diagrams vs. screenshots, and ADR #8 the currency model (uiSurfaces/vendorStepsUrl link-checking, per-unit reviewByDate/staleAfter, last-checked stamp).",
   "acceptanceCriteria": [
     "ADR #1 (content format: MDX vs JSON) is decided first and explicitly noted as a prerequisite for the curriculum schema and authoring",
-    "ADRs recorded for UI framework (with i18n/RTL/accessibility support as a hard input), SW tooling + precache budget/eviction + content-version manifest, multi-format pipeline, reporting-links data model + refresh cadence, and readability metric + Grade-6 target/Grade-8 ceiling",
+    "ADRs recorded for UI framework (with i18n/RTL/accessibility support as a hard input), SW tooling + precache budget/eviction + content-version manifest, multi-format pipeline, reporting-links/scamPatterns/terms data model + refresh cadence, and readability metric + Grade-6 target/Grade-8 ceiling",
+    "ADR #7 (abstracted/redrawn UI diagrams over screenshots) and ADR #8 (currency model: uiSurfaces/vendorStepsUrl CI link-checking, reviewByDate/staleAfter, last-checked stamp) recorded",
     "Each ADR states its impact on accessibility, offline behaviour, and licence/provenance posture",
     "Decisions are consistent with the project guardrails (zero telemetry/PII, no affiliate links, paraphrase+cite, high-risk expert gate)"
   ],
