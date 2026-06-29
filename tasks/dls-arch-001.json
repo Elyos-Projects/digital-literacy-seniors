@@ -1,0 +1,32 @@
+{
+  "id": "dls-arch-001",
+  "title": "ADRs: content format (decide first), UI framework, SW tooling, multi-format pipeline, reporting-links model, readability tooling",
+  "project": "digital-literacy-seniors",
+  "type": "design-spec",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["digital-literacy", "older-adults", "online-safety", "accessibility", "software"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "digital-literacy-seniors is an open, accessible, facilitator-ready curriculum teaching older adults device/internet basics and, critically, scam/fraud awareness. The scam/fraud, money, and health/government modules are high-risk and gate on credentialed-expert sign-off. This task records the foundational architecture decisions so the content schema and renderers can be built on a settled basis.",
+  "objective": "Record the M0 ADRs with rationale and trade-offs, deciding the content format FIRST (the schema and renderers depend on it), then the UI framework (i18n/RTL support as input), service-worker tooling + precache budget/eviction + content-version manifest, the multi-format output pipeline (web/print/large-print/plain-language/slides), the jurisdiction-keyed reporting-links data model + refresh cadence, and the readability tooling + Grade-6 target / Grade-8 hard ceiling.",
+  "acceptanceCriteria": [
+    "ADR #1 (content format: MDX vs JSON) is decided first and explicitly noted as a prerequisite for the curriculum schema and authoring",
+    "ADRs recorded for UI framework (with i18n/RTL/accessibility support as a hard input), SW tooling + precache budget/eviction + content-version manifest, multi-format pipeline, reporting-links data model + refresh cadence, and readability metric + Grade-6 target/Grade-8 ceiling",
+    "Each ADR states its impact on accessibility, offline behaviour, and licence/provenance posture",
+    "Decisions are consistent with the project guardrails (zero telemetry/PII, no affiliate links, paraphrase+cite, high-risk expert gate)"
+  ],
+  "resources": [
+    "C:\\code\\elyos\\planning\\projects\\digital-literacy-seniors\\PLAN.md",
+    "C:\\code\\elyos\\packages\\schema\\src\\schemas.ts",
+    "C:\\code\\elyos\\docs\\good-deed-definition.md",
+    "https://www.w3.org/WAI/WCAG22/quickref/"
+  ],
+  "output": "A design-spec document recording the M0 architecture decision records (ADRs) with rationale, trade-offs, and guardrail-impact notes, content format decided first.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}
