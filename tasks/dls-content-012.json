@@ -1,0 +1,36 @@
+{
+  "id": "dls-content-012",
+  "title": "Module: Scam & Fraud Awareness (phishing, smishing, tech-support, romance, imposter scams)",
+  "project": "digital-literacy-seniors",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["digital-literacy", "older-adults", "online-safety", "consumer-protection", "fraud-awareness", "education"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "Older adults lose more money to fraud than any other age group; this module is the most safety-critical piece of the curriculum. It is classified high risk and CANNOT merge or ship without a complete expertSignoff from the fraud/consumer-protection expert secured in dls-expert-014, plus a PR-tied review-log entry. Scam examples must be original, clearly-labelled fictional fixtures — no real brand logos, no reproduced real scam messages. The module must teach recognition of scams as red flags and NEVER instruct learners to perform the actions scammers request (remote access, code read-out, gift-card purchase, calling numbers in messages). Depends on dls-data-011 (reporting links) and dls-expert-014 (expert secured).",
+  "objective": "Author the 'Scam & Fraud Awareness' curriculum unit covering elder-targeted scam types (phishing, smishing, tech-support, romance, imposter/grandparent scams, fake-invoice/gift-card scams). For each type: recognition red flags, what to do (pause, verify via official channel, report), what NOT to do (never grant remote access, read out codes, buy gift cards, call numbers from messages). Use original clearly-labelled fictional fixtures. Carry 'informational, not a substitute for professional advice or law-enforcement guidance' framing. Link to jurisdiction-aware official reporting channels via dls-data-011. Cannot merge without complete expertSignoff.",
+  "acceptanceCriteria": [
+    "Module covers phishing, smishing, tech-support scams, romance scams, imposter/grandparent scams, and fake-invoice/gift-card scams with recognition red flags for each",
+    "No exploitable-behaviour instructions present: actions scammers request (granting remote access, reading out one-time codes, buying gift cards, calling numbers from messages) appear ONLY as red flags, never as instructions",
+    "All scam examples are original, clearly-labelled fictional fixtures: fake names, fake numbers, 'EXAMPLE' watermark; no real brand logos, no agency seals, no reproduced real scam messages or brand assets",
+    "Module carries explicit 'informational only — not a substitute for professional advice or law-enforcement guidance' framing (notAdviceFraming: true)",
+    "'What to do if it happened' section links exclusively to official reporting channels from the dls-data-011 data layer for the learner's jurisdiction",
+    "Complete expertSignoff recorded (name, credential, scope, date, prNumber, commitSha) from the fraud/consumer-protection expert (secured in dls-expert-014) before merge",
+    "reviewedBy and approvedBy are distinct people; PR-tied review-log entry with PR#, commit SHA, contentVersion, reviewer, approver, expert, sources checked",
+    "Readability at ~Grade 6; passes axe, readability, citation, risk-tier CI gates"
+  ],
+  "resources": [
+    "https://consumer.ftc.gov/",
+    "https://www.ic3.gov/",
+    "https://www.cisa.gov/",
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+  ],
+  "output": "A validated high-risk CurriculumUnit document for 'Scam & Fraud Awareness' with complete expertSignoff, PR-tied review-log, original fictional fixtures, and a PR that passes all CI gates including the risk-tier gate.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

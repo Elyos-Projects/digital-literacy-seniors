@@ -1,0 +1,35 @@
+{
+  "id": "dls-media-019",
+  "title": "Captioned/transcribed video scripts for 2 modules (scripts only; production is backlog)",
+  "project": "digital-literacy-seniors",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["digital-literacy", "older-adults", "education", "accessibility", "media", "plain-language"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Video can significantly improve comprehension and engagement for older-adult learners, particularly those with low print literacy. This task produces scripts and captions for 2 modules only — actual video production is backlog (dls-media-025). Scripts must be written to work as standalone readable transcripts for learners who cannot view video, and as captions for those who are Deaf or hard of hearing. Scripts must not introduce content not present in the reviewed source modules, and must be reviewed by both an accessibility reviewer (for caption quality) and a content reviewer. Depends on dls-content-006.",
+  "objective": "Write video scripts with full verbatim captions/transcripts for 2 core curriculum modules (provisionally 'Getting Online' and 'Communication' from dls-content-006). Scripts: plain-language narration aligned to module content, on-screen description annotations for key visuals, segment timing, caption track formatted to accessibility standards (80 chars/line max, 2 lines max per caption, reading-speed appropriate). Transcripts standalone-readable. No content not present in reviewed source modules.",
+  "acceptanceCriteria": [
+    "Scripts and caption tracks produced for 2 curriculum modules (provisionally Getting Online and Communication from dls-content-006)",
+    "Each script: narration text, on-screen visual descriptions, segment markers and timing, caption track in a standard accessible format (SRT or WebVTT)",
+    "Caption track meets accessibility standards: max 80 characters per line, max 2 lines per caption, reading speed appropriate for older adults (~130 wpm equivalent), accurate punctuation",
+    "Transcript is standalone-readable as a document for learners who cannot view video",
+    "Script content is faithful to the reviewed source module — no new claims, warnings, or instructions introduced that are not in the approved module",
+    "Reviewed by an accessibility reviewer (caption quality and a11y compliance) and a content reviewer (faithfulness to source module); reviewer and approver are distinct people",
+    "PR-tied review-log entry; scripts committed in a format ready for future video production (dls-media-025)"
+  ],
+  "resources": [
+    "https://www.w3.org/WAI/WCAG22/quickref/",
+    "https://www.w3.org/TR/webvtt1/",
+    "https://www.plainlanguage.gov/",
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+  ],
+  "output": "Accessible video scripts and WebVTT/SRT caption tracks for 2 curriculum modules, reviewed and committed to the repository, with a PR-tied review-log entry.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

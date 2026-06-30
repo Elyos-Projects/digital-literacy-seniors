@@ -1,0 +1,35 @@
+{
+  "id": "dls-content-027",
+  "title": "What to do if you have been scammed: deepening with jurisdiction expansion",
+  "project": "digital-literacy-seniors",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["digital-literacy", "older-adults", "online-safety", "consumer-protection", "fraud-awareness", "education"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "The Scam & Fraud Awareness module (dls-content-012) includes a 'what to do if it happened' section linking to official reporting channels. This backlog task deepens that section into a standalone module with expanded jurisdiction coverage. It is expert-gated (high risk), links only to official channels (never handles cases or claims to aid recovery), and cannot ship without a complete expertSignoff. The project does not handle fraud cases, recover money, or file reports on behalf of learners.",
+  "objective": "Author a deepened 'What to Do If You Have Been Scammed' module expanding on the foundational scam module with more jurisdictions covered in dls-data-011, more scam type-specific response guidance, and more detailed step-by-step direction to official reporting channels. Links only; no case handling. 'Informational only' framing mandatory. Expert-gated: cannot ship without complete expertSignoff from the fraud/consumer-protection expert.",
+  "acceptanceCriteria": [
+    "Module provides expanded response guidance (what to do immediately, who to contact, how to report) for at least 2 jurisdictions covered in dls-data-011",
+    "Links exclusively to official government reporting channels; no commercial 'fraud recovery' services, no case handling, no money recovery claims",
+    "Carries explicit 'informational only — not a substitute for law-enforcement guidance or professional advice' framing (notAdviceFraming: true)",
+    "Complete expertSignoff from the fraud/consumer-protection expert recorded before merge",
+    "No exploitable-behaviour instructions; no content that could facilitate further victimisation",
+    "Every claim source-cited; readability at ~Grade 6; passes all CI gates including risk-tier gate",
+    "reviewedBy and approvedBy are distinct; PR-tied review-log entry"
+  ],
+  "resources": [
+    "https://consumer.ftc.gov/",
+    "https://www.ic3.gov/",
+    "https://www.usa.gov/",
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+  ],
+  "output": "A validated high-risk CurriculumUnit deepening the post-scam response guidance with expanded jurisdictions, expert sign-off, and a PR passing all CI gates.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

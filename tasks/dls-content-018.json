@@ -1,0 +1,36 @@
+{
+  "id": "dls-content-018",
+  "title": "Plain-language / easy-read variant of the Scam & Fraud module",
+  "project": "digital-literacy-seniors",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["digital-literacy", "older-adults", "online-safety", "consumer-protection", "fraud-awareness", "plain-language", "accessibility"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Older adults with low literacy, mild cognitive change, or English as a second language need a simplified variant of the Scam & Fraud Awareness module that preserves all expert-approved safety meaning. This is a NEW SURFACE FOR HARM — simplification can introduce errors or omit critical warnings — and therefore requires re-confirmation by the fraud/consumer-protection expert before it ships. The 'not advice' framing and reporting links from dls-data-011 must be retained. Depends on dls-content-012 (standard scam module approved by expert).",
+  "objective": "Produce an easy-read / plain-language variant of the Scam & Fraud Awareness module (dls-content-012): shorter sentences, simpler vocabulary, more white space, clear visual structure. The variant must preserve the expert-approved safety meaning of the standard module exactly — no omission of critical warnings, no introduction of simplified instructions that could mislead. 'Not advice' framing and jurisdiction-aware reporting links retained. Re-confirmed by the fraud expert before ship.",
+  "acceptanceCriteria": [
+    "Easy-read variant covers the same scam types, red flags, and response guidance as the standard module (dls-content-012) — no safety-critical content omitted or diluted",
+    "Expert-approved safety meaning preserved exactly; simplification has not introduced misleading simplifications or removed critical warnings",
+    "Re-confirmed by the fraud/consumer-protection expert (same expert who signed off dls-content-012 or equivalent); complete expertSignoff recorded",
+    "Carries 'informational only — not a substitute for professional advice or law-enforcement guidance' framing (notAdviceFraming: true)",
+    "Reporting links retained via dls-data-011 data layer; no exploitable-behaviour instructions present",
+    "Plain-language readability target met (lower than standard module; Grade 4-5 target where possible without losing safety meaning)",
+    "reviewedBy and approvedBy are distinct people; PR-tied review-log entry; passes all CI gates including risk-tier gate",
+    "Variant is stored with variant: 'plain-language' in the CurriculumUnit schema and renders correctly in all output formats"
+  ],
+  "resources": [
+    "https://consumer.ftc.gov/",
+    "https://www.ic3.gov/",
+    "https://www.plainlanguage.gov/",
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+  ],
+  "output": "A validated easy-read/plain-language variant CurriculumUnit for Scam & Fraud Awareness, re-confirmed by the fraud expert, with PR-tied review-log and a PR passing all CI gates.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

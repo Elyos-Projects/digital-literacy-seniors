@@ -1,0 +1,31 @@
+{
+  "id": "dls-partner-020",
+  "title": "Secure a named partner (library/senior-centre/AAA-type body): need, segment, region, language, endorsement",
+  "project": "digital-literacy-seniors",
+  "type": "research",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["digital-literacy", "older-adults", "community-engagement", "outcomes", "partnership"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "No partner organisation is currently secured; verifiedNeed is false for all tasks. A named library system, senior centre, or Area-Agency-on-Aging-type body that confirms need in writing (letter of support or MOU) is required before the project-level Definition of Shipped (partner-adopted) is met. On success, verifiedNeed flips to true and requestor is set to the named org across tasks. Partner outreach should run in parallel from M1 so it does not block the M4 launch gate. This is a human/relationship task, not a software task.",
+  "objective": "Identify and secure a named partner organisation — a public library system, senior centre, council on aging, Area Agency on Aging, Age-UK-type body, or equivalent — that confirms the curriculum need in writing. The partner provides: confirmation of need (letter of support or MOU), learner segment description, region(s), and priority language(s). On success, verifiedNeed flips to true and requestor is set to the named organisation for all tasks.",
+  "acceptanceCriteria": [
+    "A named partner organisation (library/senior-centre/AAA-type body or equivalent) is identified and has confirmed need in writing (letter of support, email confirmation, or MOU)",
+    "Partner has identified: learner segment (e.g. beginners broadly, low-vision, ESL, caregivers), primary region(s), and priority language(s)",
+    "Partnership document (letter of support or MOU) is committed to the repository or referenced in the outcomes record",
+    "verifiedNeed updated to true and requestor updated to the named organisation name across all relevant task JSON files",
+    "Partner contact and engagement process documented for ongoing stewardship",
+    "No endorsement of any commercial product or service implied by the partnership"
+  ],
+  "resources": [
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+  ],
+  "output": "A document recording the secured partner organisation, their confirmation of need, learner segment/region/language, and the letter of support or MOU reference.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

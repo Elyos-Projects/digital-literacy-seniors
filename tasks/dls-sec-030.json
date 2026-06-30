@@ -1,0 +1,31 @@
+{
+  "id": "dls-sec-030",
+  "title": "Dependency/supply-chain audit and SRI hardening",
+  "project": "digital-literacy-seniors",
+  "type": "maintenance",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["digital-literacy", "older-adults", "security", "software", "maintenance"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "The curriculum targets a fraud-vulnerable population; supply-chain compromise that injects malicious scripts would be particularly harmful. The project uses pinned/locked pnpm dependencies and a strict CSP, but periodic dependency audits and SRI hardening are needed as a recurring maintenance gate. This is a recurring task (run after major dependency updates and on a periodic schedule). Part of the defense-in-depth security posture described in the PLAN.md.",
+  "objective": "Perform a dependency and supply-chain audit: check for known vulnerabilities in all dependencies, review any dependencies added since the last audit, assess bundle composition for unexpected third-party inclusions, apply Subresource Integrity (SRI) where applicable, and update the pnpm lockfile. Produce an audit report. Fail CI on any high-severity vulnerability with a known fix.",
+  "acceptanceCriteria": [
+    "pnpm audit run; all high-severity vulnerabilities with known fixes resolved; remaining known issues documented with justification",
+    "All dependencies added since the last audit reviewed for legitimacy, necessity, and transitive risk",
+    "Bundle composition checked for any unexpected third-party scripts, trackers, or analytics inclusions",
+    "SRI applied to any externally-sourced resources where applicable (all fonts and scripts should already be self-hosted per CSP; document if SRI is not applicable)",
+    "pnpm lockfile updated and committed; CI passes after update",
+    "Audit report produced: date, packages reviewed, issues found, actions taken, remaining open issues with justification"
+  ],
+  "resources": [
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+  ],
+  "output": "A pull request updating the dependency lockfile, applying SRI where applicable, and including an audit report, with CI passing.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

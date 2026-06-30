@@ -1,0 +1,34 @@
+{
+  "id": "dls-deploy-022",
+  "title": "Production deployment (HTTPS, versioned cache, safety-correction refresh path) + disclaimer/branding",
+  "project": "digital-literacy-seniors",
+  "type": "code",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["digital-literacy", "older-adults", "software", "deployment", "accessibility", "security"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "The curriculum must be deployed to a static HTTPS host (GitHub Pages / Netlify / Cloudflare Pages) with a versioned precache strategy and — critically — a non-dismissible safety-correction refresh path that can purge and re-fetch any corrected high-risk unit. A learner must never be stuck on stale fraud or reporting guidance. The production build must carry a visible 'not an official agency product' disclaimer, CC-BY attribution, and branding terms. No telemetry, no PII, no affiliate links in production. Depends on dls-a11y-009 and dls-i18n-016.",
+  "objective": "Deploy the production static build to an HTTPS static host. Implement versioned precache via content-version manifest. Implement a non-dismissible safety-correction refresh path that purges and re-fetches any corrected high-risk curriculum unit when a new content version is detected — a learner cannot dismiss or defer this for high-risk units. Add visible disclaimer ('not an official agency product unless a named partner endorses it'), CC-BY-4.0 attribution on content, and branding terms. Verify: no telemetry, zero PII, zero affiliate links, CSP connect-src 'none'.",
+  "acceptanceCriteria": [
+    "Static production build deployed to HTTPS static host (GitHub Pages, Netlify, or Cloudflare Pages); all routes serve over HTTPS only",
+    "Content-version manifest implemented; service worker uses versioned precache with explicit eviction strategy",
+    "Non-dismissible safety-correction refresh path: when a corrected high-risk unit (riskTier:'high') is detected via a new content version, the service worker purges and re-fetches the corrected unit; this prompt cannot be dismissed or deferred by the learner",
+    "Visible 'not an official agency product unless a named partner endorses it' disclaimer on every page",
+    "CC-BY-4.0 attribution on all content; branding terms documented (no agency seals, no brand logos)",
+    "Production build verified: zero telemetry endpoints, zero third-party trackers, zero PII fields, zero affiliate links; CSP connect-src 'none' asserted; network-interception E2E passes",
+    "All CI gates (lint/type/unit/a11y/readability/citation/risk-tier/no-telemetry+affiliate/offline) pass on the production build"
+  ],
+  "resources": [
+    "https://web.dev/progressive-web-apps/",
+    "https://www.w3.org/WAI/WCAG22/quickref/",
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+  ],
+  "output": "A pull request configuring and verifying the production deployment with HTTPS, versioned cache, non-dismissible safety-correction refresh path, disclaimer, attribution, and branding terms.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "dls-content-024",
+  "title": "Caregiver-tailored track: helping a relative get online safely",
+  "project": "digital-literacy-seniors",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["digital-literacy", "older-adults", "caregiving", "online-safety", "education", "plain-language"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Family members and informal helpers are a significant last-mile distribution channel for digital literacy support. A caregiver-tailored track provides material specifically framed for people helping an older relative get online safely — different in tone and emphasis from the learner-facing modules. Fraud-related sections within this track require content review and expert review before ship. Backlog item: partner-driven prioritisation. Depends on core curriculum modules being stable.",
+  "objective": "Author a caregiver-tailored curriculum track ('Helping a Relative Get Online Safely') covering: how to support without taking over, teaching digital confidence respectfully, helping a relative recognise scam red flags, and where to get help. Fraud-related sections receive content and expert review. Product-neutral; dignity-first tone.",
+  "acceptanceCriteria": [
+    "Caregiver track produced as one or more CurriculumUnit documents conforming to the dls-data-002 schema",
+    "Framed for informal helpers (family/friends), not for the older adult learner directly; respectful, non-patronising tone toward both the caregiver and the older adult",
+    "Fraud-related sections reviewed by a content reviewer and the fraud/consumer-protection expert; complete expertSignoff recorded for any fraud content",
+    "All claims source-cited; readability appropriate for a general adult audience; no third-party logos or agency seals",
+    "reviewedBy and approvedBy are distinct people; PR-tied review-log entry; passes all applicable CI gates"
+  ],
+  "resources": [
+    "https://consumer.ftc.gov/",
+    "https://www.usa.gov/",
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+  ],
+  "output": "One or more validated CurriculumUnit documents for the caregiver-tailored track, with source citations and review-log entries, in a PR passing CI gates.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

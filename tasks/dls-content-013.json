@@ -1,0 +1,36 @@
+{
+  "id": "dls-content-013",
+  "title": "Module: Money & Shopping Online Safely (product-neutral, not financial advice)",
+  "project": "digital-literacy-seniors",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["digital-literacy", "older-adults", "online-safety", "consumer-protection", "financial-literacy", "education"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Online financial activity is a high-risk domain for older adults — the combination of unfamiliar technology and real money creates significant harm potential. This module is classified high risk and CANNOT merge or ship without a complete expertSignoff from an accredited financial counsellor (AFC) or equivalent secured in dls-expert-014. Content must stay orientation-level and product-neutral — no vendor recommendations, no financial advice, no affiliate links. 'Not a substitute for a professional financial advisor' framing is mandatory. Depends on dls-data-011 and dls-expert-014.",
+  "objective": "Author the 'Money & Shopping Online Safely' curriculum unit covering: recognising safe vs unsafe online retailers, understanding payment methods (general concepts, not product recs), recognising financial scam red flags (fake invoices, gift-card scams, fake charities), checking statements/accounts, and what to do if something goes wrong. Product-neutral throughout. 'Not financial advice' framing present. Links to official consumer-protection channels from dls-data-011. Cannot merge without complete AFC expertSignoff.",
+  "acceptanceCriteria": [
+    "Module covers safe vs unsafe online shopping indicators, payment method concepts (product-neutral), financial scam red flags, reviewing statements, and what to do if something goes wrong",
+    "Strictly product-neutral: no named banks, payment apps, retailers, or financial products endorsed; no affiliate links",
+    "Carries explicit 'informational only — not a substitute for professional financial advice' framing (notAdviceFraming: true)",
+    "Content is orientation-level literacy/education, not financial planning or investment guidance",
+    "Complete expertSignoff recorded (name, credential, scope, date, prNumber, commitSha) from an accredited financial counsellor (AFC) or equivalent before merge",
+    "Links to official consumer-protection reporting channels from dls-data-011 data layer",
+    "Every factual claim cited to a public-domain or openly-licensed source; no verbatim copying; no third-party logos or brand seals",
+    "reviewedBy and approvedBy are distinct people; PR-tied review-log entry; passes all CI gates including risk-tier gate"
+  ],
+  "resources": [
+    "https://consumer.ftc.gov/",
+    "https://www.consumerfinance.gov/",
+    "https://www.usa.gov/",
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+  ],
+  "output": "A validated high-risk CurriculumUnit document for 'Money & Shopping Online Safely' with complete AFC expertSignoff, PR-tied review-log, and a PR that passes all CI gates including the risk-tier gate.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

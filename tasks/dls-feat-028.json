@@ -1,0 +1,33 @@
+{
+  "id": "dls-feat-028",
+  "title": "On-device practice scam-spotting activity (safe fixtures, no PII, offline)",
+  "project": "digital-literacy-seniors",
+  "type": "code",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["digital-literacy", "older-adults", "online-safety", "software", "accessibility", "education"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "An interactive scam-spotting practice activity helps learners apply recognition skills in a safe, controlled environment. All activities run entirely on-device (offline capable), use safe fictional fixtures only, never prompt for real credentials or personal information, and transmit nothing off-device. The activity UI must be fully accessible (WCAG 2.2 AA) and senior-usable. Content for safe fixtures must be reviewed by the content reviewer and the fraud expert to ensure no fixture inadvertently teaches exploitable behaviour.",
+  "objective": "Build an on-device, offline-capable scam-spotting practice activity integrated into the PWA. Learners are shown example messages (safe, original, clearly-labelled fictional fixtures) and identify whether each is legitimate or a scam, with feedback and explanation. No real credentials entered; no text transmitted or stored off-device. Activity is fully accessible (keyboard, screen reader) and passes the senior-usability checklist. Fixtures reviewed by content and fraud expert.",
+  "acceptanceCriteria": [
+    "Interactive scam-spotting activity runs fully on-device and offline (no network requests during activity); service worker precaches activity assets",
+    "All example fixtures are original, clearly-labelled fictional: fake names, fake numbers, 'EXAMPLE' watermark; no real brand logos, no reproduced real scam messages",
+    "Learners are never prompted to enter real passwords, PII, or account details; no text transmitted or stored off-device",
+    "Activity reviewed by the fraud/consumer-protection expert to confirm fixtures teach recognition skills and contain no exploitable-behaviour instructions",
+    "Fully keyboard navigable and screen-reader accessible; passes axe audit with zero critical issues; passes senior-usability checklist",
+    "Activity integrated into the PWA and passes all CI gates (a11y, no-telemetry, offline E2E)"
+  ],
+  "resources": [
+    "https://www.w3.org/WAI/WCAG22/quickref/",
+    "https://consumer.ftc.gov/",
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+  ],
+  "output": "A pull request adding the on-device scam-spotting practice activity with safe fictional fixtures, zero PII transmission, full accessibility, and passing CI gates.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

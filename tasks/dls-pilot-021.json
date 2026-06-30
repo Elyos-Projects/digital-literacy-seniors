@@ -1,0 +1,32 @@
+{
+  "id": "dls-pilot-021",
+  "title": "Facilitated pilot with anonymous pre/post confidence + scam-recognition instruments",
+  "project": "digital-literacy-seniors",
+  "type": "research",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["digital-literacy", "older-adults", "outcomes", "community-engagement", "education", "privacy"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "The project's headline outcome metrics are learner confidence gain and scam-recognition gain, measured via anonymous pre/post instruments in a facilitated pilot. No individual learner records are created — all data is anonymous and aggregate. The pilot design must protect a vulnerable population while still measuring real impact. Pre/post instruments cover a 5-point self-efficacy confidence scale and a scam-spotting quiz. Results feed content improvements. Depends on dls-content-012 (scam module) and dls-a11y-009 (accessible curriculum). Requires a partner from dls-partner-020.",
+  "objective": "Design and run a facilitated pilot of the curriculum with a cohort of older adult learners through the secured partner. Administer anonymous pre/post instruments: a 5-point self-efficacy confidence scale and a scam-recognition quiz. Collect aggregate, anonymised results only — no individual learner records. Report results toward the project targets (>=+1.0 confidence gain; >=+25 percentage-point scam-recognition gain). Feed findings into content improvements.",
+  "acceptanceCriteria": [
+    "Facilitated pilot run with a real cohort of older adult learners through the named partner (dls-partner-020)",
+    "Anonymous pre/post instruments administered: 5-point self-efficacy confidence scale and scam-spotting quiz covering module content",
+    "No individual learner records created; all data collected as anonymous aggregate only; no PII transmitted or stored",
+    "Aggregate pre/post results reported for both confidence (target: >=+1.0 mean) and scam-recognition (target: >=+25 percentage-point improvement)",
+    "Pilot report includes: partner name, period, setting, distinct learners reached (confirmed count), region/language, aggregate pre/post results, and qualitative facilitator observations",
+    "Findings documented and fed into a content-improvement backlog item for any module that shows low comprehension",
+    "Pilot methodology documented so it can be replicated by other partner facilitators"
+  ],
+  "resources": [
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+  ],
+  "output": "A pilot report documenting the facilitated session, anonymous aggregate pre/post results (confidence and scam-recognition), learner reach count, and content-improvement findings.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

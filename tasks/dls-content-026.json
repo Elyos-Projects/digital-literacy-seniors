@@ -1,0 +1,31 @@
+{
+  "id": "dls-content-026",
+  "title": "Additional locales and easy-read variants of core modules (partner-driven languages)",
+  "project": "digital-literacy-seniors",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["digital-literacy", "older-adults", "accessibility", "i18n", "translation", "education"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "translation",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "Beyond the first locale (dls-l10n-017), additional locales and easy-read variants are driven by partner need and community demand. Each locale must follow the same safety-accuracy review process as the first locale: competent speaker plus safety-accuracy re-check (for high-risk modules, re-verified against the expert-approved source meaning). Languages and priority modules are TBD pending partner input. Each locale and variant delivered under CC-BY-4.0.",
+  "objective": "Produce additional non-English locales and/or easy-read variants of core curriculum modules as directed by partner need. Each locale: UI strings + at least core modules. Each translation safety-accuracy reviewed by a competent speaker distinct from the translator. High-module translations re-verified against the expert-approved source meaning.",
+  "acceptanceCriteria": [
+    "Additional locale(s) or easy-read variant(s) specified by partner (language and modules TBD); each locale covers UI strings and at least core curriculum modules",
+    "Each translation reviewed for safety meaning and accuracy by a competent speaker distinct from the translator",
+    "High-module translations (scam/fraud, money, health/gov) re-verified against the expert-approved source meaning; additional expertSignoff recorded if the expert determines re-verification is required",
+    "Derivative licence and attribution rules respected; contentLicense: CC-BY-4.0 on all translated units",
+    "CI i18n completeness check passes for each new locale; safe fallback to English verified",
+    "PR-tied review-log entry for each locale/variant"
+  ],
+  "resources": [
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+  ],
+  "output": "Pull requests adding partner-driven additional locales and/or easy-read module variants, each with safety-accuracy review sign-off and passing CI gates.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

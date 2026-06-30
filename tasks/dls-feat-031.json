@@ -1,0 +1,34 @@
+{
+  "id": "dls-feat-031",
+  "title": "Native app-store wrappers (TWA/Capacitor)",
+  "project": "digital-literacy-seniors",
+  "type": "code",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["digital-literacy", "older-adults", "software", "accessibility", "mobile"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "Native app-store presence (Google Play via Trusted Web Activity, Apple App Store via Capacitor or equivalent) is explicitly out of launch scope for the initial release, which ships as a PWA/static site. This backlog task covers the wrapper implementation for future platform reach. App-store submission must not compromise the zero-telemetry/zero-PII posture or the offline-capable behaviour of the curriculum. App-store metadata and screenshots must respect the no-endorsement and no-commercial-product policies.",
+  "objective": "Implement native app-store wrappers for the existing PWA: a Trusted Web Activity (TWA) for Google Play and a Capacitor-based wrapper for Apple App Store. Both wrappers must preserve the zero-telemetry, zero-PII, zero-affiliate-link, and offline-capable behaviour of the PWA. App-store listing metadata must carry the 'not an official agency product' disclaimer and not imply commercial or government endorsement.",
+  "acceptanceCriteria": [
+    "TWA wrapper built and verified for Google Play submission; offline behaviour, CSP, and zero-telemetry posture preserved",
+    "Capacitor-based wrapper built for Apple App Store; same zero-telemetry/zero-PII/offline guarantees",
+    "Neither wrapper introduces new telemetry, analytics, PII collection, affiliate links, or third-party SDKs",
+    "App-store listing metadata includes 'not an official agency product' disclaimer; no commercial or government endorsement implied",
+    "Both wrappers pass all existing CI gates; no regressions to the PWA",
+    "Wrapper release process documented for the steward"
+  ],
+  "resources": [
+    "https://developer.chrome.com/docs/android/trusted-web-activity/",
+    "https://capacitorjs.com/",
+    "https://www.w3.org/WAI/WCAG22/quickref/",
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+  ],
+  "output": "A pull request adding TWA and Capacitor wrappers for native app-store distribution, preserving all zero-telemetry and offline guarantees, with CI passing.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

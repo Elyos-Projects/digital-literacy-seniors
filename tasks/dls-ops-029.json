@@ -1,0 +1,34 @@
+{
+  "id": "dls-ops-029",
+  "title": "Periodic re-validation pass vs. updated official guidance and reporting links",
+  "project": "digital-literacy-seniors",
+  "type": "maintenance",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["digital-literacy", "older-adults", "maintenance", "online-safety", "consumer-protection", "quality"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Scam tactics evolve and official guidance changes; stale curriculum content can be as harmful as inaccurate content. Reporting links are the most critical: a stale reporting URL could misdirect a fraud victim. This is a recurring maintenance task (not a one-off) running on the cadence defined in dls-ops-023. High modules must be re-confirmed by the relevant credentialed expert on any material guidance change. Backlog: instantiated per cadence period after the ops process (dls-ops-023) is established.",
+  "objective": "Perform a periodic re-validation pass across all curriculum units: verify all reporting links in dls-data-011 are current and live; check all source citations for relevance and currency; identify any scam types or safety guidance that has materially changed since last review; update lastReviewed dates; flag any unit requiring content update or expert re-confirmation; produce a review-pass report.",
+  "acceptanceCriteria": [
+    "All reporting links in dls-data-011 manually verified as live and correct; stale/dead links updated with new verifiedDate; any changed channels flagged for content update",
+    "All source citations in modules checked for continued availability and relevance; any changed or removed sources flagged",
+    "Any scam types or safety guidance that has materially changed since last review identified and flagged for content update",
+    "lastReviewed dates updated for all reviewed units",
+    "Any riskTier:'high' unit with material guidance changes flagged for expert re-confirmation before re-publishing",
+    "Re-validation report produced: review date, units reviewed, issues found, actions taken, units requiring expert re-confirmation"
+  ],
+  "resources": [
+    "https://consumer.ftc.gov/",
+    "https://www.ic3.gov/",
+    "https://www.cisa.gov/",
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+  ],
+  "output": "A re-validation report documenting the periodic review pass, link verification results, identified content issues, lastReviewed updates, and any units flagged for expert re-confirmation.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

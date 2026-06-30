@@ -1,0 +1,34 @@
+{
+  "id": "dls-expert-014",
+  "title": "Secure credentialed expert reviewer(s) + document the high-risk expert-review protocol",
+  "project": "digital-literacy-seniors",
+  "type": "research",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["digital-literacy", "older-adults", "online-safety", "consumer-protection", "governance", "risk-management"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Three high-risk modules (Scam & Fraud Awareness, Money & Shopping Online, Health & Government Services Online) CANNOT merge or ship without a complete expertSignoff from a credentialed expert in the relevant domain. This is enforced by the risk-tier CI gate. The experts must be secured and a written review protocol documented before any high module can be delivered. Securing experts and a partner organisation are the two critical-path non-software dependencies; pursuit should start in parallel with M1. This task has no software dependency but should be started as early as possible.",
+  "objective": "Identify and secure at least the fraud/consumer-protection expert before dls-content-012 can ship; the accredited financial counsellor (AFC) before dls-content-013; and the licensed clinician or health-literacy professional before dls-content-015. Document a written expert-review protocol specifying: the credential bar per domain, what the expert verifies, how expertSignoff is recorded in the schema (name/credential/scope/date/prNumber/commitSha), and the re-review cadence for high modules.",
+  "acceptanceCriteria": [
+    "At least the fraud/consumer-protection expert is secured (named, credential recorded in the protocol document) before dls-content-012 can ship",
+    "The accredited financial counsellor (AFC) or equivalent is secured before dls-content-013 can ship",
+    "The licensed clinician or qualified health-literacy professional is secured before dls-content-015 can ship",
+    "Written expert-review protocol document produced specifying: credential bar per domain, what the expert verifies (accuracy, 'not advice' framing, no exploitable-behaviour instructions, reporting-links correctness), how expertSignoff is recorded in the schema, and the re-review cadence",
+    "Protocol distinguishes expert reviewer (content sign-off) from partner organisation (verifiedNeed); securing an expert does not flip verifiedNeed to true",
+    "Protocol is approved by the maintainer and steward and committed to the repository"
+  ],
+  "resources": [
+    "https://consumer.ftc.gov/",
+    "https://www.ic3.gov/",
+    "https://www.usa.gov/",
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+  ],
+  "output": "A document recording the secured credentialed expert(s) (name, credential, domain scope) and the written high-risk expert-review protocol, committed to the repository.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}
