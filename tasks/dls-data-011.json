@@ -1,0 +1,35 @@
+{
+  "id": "dls-data-011",
+  "title": "Reporting-links data layer (jurisdiction-keyed official scam-reporting/help channels)",
+  "project": "digital-literacy-seniors",
+  "type": "data",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["digital-literacy", "older-adults", "online-safety", "consumer-protection", "fraud-awareness", "data"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "Scam and fraud guidance must link to official reporting and help channels for the learner's jurisdiction — not improvised instructions, not commercial 'recovery' services. Because these links change faster than lesson prose, they are stored as a separate structured data layer keyed by region so they can be reviewed, verified, and updated independently. At least one jurisdiction must be complete and verified before the Scam module (dls-content-012) can ship. This is a high-risk data task because stale or incorrect reporting links could direct fraud victims to wrong or harmful destinations. Depends on dls-data-002 (schema) and dls-arch-001 (reporting-links model ADR).",
+  "objective": "Build and populate the jurisdiction-keyed reporting-links data layer as a structured dataset: region → {agency, purpose, url, verifiedDate}. Populate at least one complete jurisdiction (provisionally US) covering scam/fraud reporting (FTC, FBI IC3), consumer protection, and elder-protection channels. All links must point to official government agencies only — no commercial 'fraud recovery' services. Each entry verified and dated. Define the review/refresh cadence and integrate link-staleness flagging.",
+  "acceptanceCriteria": [
+    "Data layer stores reporting/help channels as region → {agency, purpose, url, verifiedDate} structured records",
+    "At least 1 jurisdiction complete and verified (provisionally US): covers FTC/consumer.ftc.gov, FBI IC3, and relevant elder-protection / consumer-protection agency",
+    "All links point exclusively to official government agencies; no commercial 'fraud recovery' or fee-based services included",
+    "Every entry has a verifiedDate and was manually verified as live and accurate at that date",
+    "Review/refresh cadence defined and documented: reporting links re-verified on a shorter cadence than general content (recommended quarterly or on any known agency change)",
+    "CI citation-lint gate updated to check reporting-links records for required fields and flag entries older than the defined cadence",
+    "Dataset reviewed by a content reviewer plus the expert reviewer (secured in dls-expert-014) before the scam module ships"
+  ],
+  "resources": [
+    "https://consumer.ftc.gov/",
+    "https://www.ic3.gov/",
+    "https://www.usa.gov/",
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+  ],
+  "output": "A validated reporting-links dataset for at least 1 jurisdiction with official channels, verified dates, refresh cadence documentation, and CI integration for staleness flagging.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "dls-media-025",
+  "title": "Produce captioned video lessons from M3 scripts",
+  "project": "digital-literacy-seniors",
+  "type": "design-spec",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["digital-literacy", "older-adults", "education", "accessibility", "media"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "Video production from the scripts authored in dls-media-019 is a backlog item — the scripts and captions come first (M3), and production follows. All produced videos must have mandatory verbatim captions/transcripts (the scripts from dls-media-019 are the source). Production choices (hosting, format, player) must maintain the zero-telemetry and offline-capable posture of the curriculum. This is a design-spec and coordination task as well as a production task.",
+  "objective": "Produce video lessons from the approved scripts (dls-media-019) for 2 core curriculum modules. Videos must be captioned with the verbatim captions from dls-media-019, production-quality, and embeddable in the PWA without introducing telemetry or third-party trackers. Design spec for video hosting and player integration must maintain zero-telemetry and support offline playback where feasible.",
+  "acceptanceCriteria": [
+    "Video lessons produced for at least 2 modules using the approved scripts from dls-media-019",
+    "Each video has mandatory verbatim captions (from dls-media-019 caption tracks) and a standalone transcript",
+    "Video hosting and player integration introduce zero telemetry, zero third-party trackers; no third-party analytics or ad networks",
+    "Player is accessible (keyboard navigable, WCAG 2.2 AA caption display, audio description provision plan documented)",
+    "Offline playback strategy documented; videos degrade gracefully in offline mode (transcript available)",
+    "Design spec for video hosting/player integration approved by maintainer before production"
+  ],
+  "resources": [
+    "https://www.w3.org/WAI/WCAG22/quickref/",
+    "https://www.w3.org/TR/webvtt1/",
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+  ],
+  "output": "A design spec for video hosting/player integration plus produced, captioned video lessons for at least 2 modules meeting accessibility and zero-telemetry requirements.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

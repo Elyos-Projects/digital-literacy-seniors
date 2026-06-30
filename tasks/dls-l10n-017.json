@@ -1,0 +1,33 @@
+{
+  "id": "dls-l10n-017",
+  "title": "First non-English locale: UI + 2 or more core modules (safety-accuracy reviewed)",
+  "project": "digital-literacy-seniors",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["digital-literacy", "older-adults", "accessibility", "i18n", "translation", "education"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "translation",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "Reaching older adults in their first language significantly improves comprehension and safety outcomes. The first non-English locale (language TBD with partner input) must include the full UI and at least 2 core curriculum modules. Translations must be reviewed for safety meaning and accuracy, not just fluency — a translation error in safety-related content (e.g. what to do in a scam) could cause real harm. The derivative contentLicense is CC-BY-4.0. Depends on dls-i18n-016 (framework) and dls-content-007 (core modules exist to translate).",
+  "objective": "Produce the first non-English locale: translate all UI strings and at least 2 core curriculum modules (e.g. 'Accounts & Passwords' and 'Online-Safety Fundamentals' from dls-content-007). Each translation must be reviewed by a competent speaker for safety meaning and accuracy (not just fluency). Derivative licence and attribution rules respected. contentLicense: CC-BY-4.0. A translation+safety reviewer distinct from the translator must sign off.",
+  "acceptanceCriteria": [
+    "All UI strings translated for the target locale; CI completeness check passes (no missing keys)",
+    "At least 2 core curriculum modules fully translated: all sections including safety-relevant content, glossary terms, and get-help section",
+    "Each translated unit reviewed by a competent speaker for safety meaning and accuracy — not just fluency; a translation that introduces a safety error must be blocked",
+    "Translation reviewer and translator are distinct people; PR-tied review-log entry records reviewer, translator, and sources cross-checked",
+    "derivative-licence and attribution rules respected for any source material; contentLicense: CC-BY-4.0 on all translated units",
+    "Translated locale passes CI completeness check and offline E2E (safe fallback to English verified when locale is partially complete)",
+    "Translated content passes readability check at equivalent target grade in the target language where tooling is available"
+  ],
+  "resources": [
+    "https://www.w3.org/WAI/WCAG22/quickref/",
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+  ],
+  "output": "A pull request adding the first non-English locale with translated UI and at least 2 core modules, with safety-accuracy review sign-off and a PR passing CI gates.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

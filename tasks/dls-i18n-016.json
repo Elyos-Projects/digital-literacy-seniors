@@ -1,0 +1,33 @@
+{
+  "id": "dls-i18n-016",
+  "title": "i18n framework (catalogs, locale negotiation + safe fallback, bundled offline fonts, RTL-ready) + CI completeness check",
+  "project": "digital-literacy-seniors",
+  "type": "code",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["digital-literacy", "older-adults", "accessibility", "software", "i18n", "pwa"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Supporting multiple languages is core to reaching diverse older-adult communities. The i18n framework must work fully offline (no runtime web-font fetches), fall back safely to English rather than showing blank or broken safety text, and support RTL layouts for languages like Arabic or Hebrew. A build-time completeness check must fail CI on any missing translation keys. Depends on dls-feat-008 (multi-format pipeline). Languages are TBD pending partner decision; this task wires the infrastructure.",
+  "objective": "Implement the i18n framework: externalise all UI strings to message catalogs keyed by locale, implement locale negotiation with safe fallback to English (never blank or broken safety text on unknown/partial locale), bundle offline fonts with required glyph coverage for each locale (no runtime web-font fetch), implement RTL-ready logical CSS layout, and add a build-time completeness check that fails CI on any missing translation key.",
+  "acceptanceCriteria": [
+    "All UI strings externalised to locale message catalogs; no hardcoded English strings in templates",
+    "Locale negotiation falls back safely to English when a locale is unknown or a translation is missing — safety-critical text is never blank or broken",
+    "Offline fonts bundled with full glyph coverage for each supported locale; zero runtime web-font requests (verified by network-interception E2E)",
+    "RTL-ready: layout uses CSS logical properties throughout; an RTL locale renders correctly without layout breakage",
+    "Build-time completeness check added to CI: fails if any message key present in the default locale catalog is absent in any other locale catalog",
+    "Framework supports content units keyed by (moduleId, lang, variant) for curriculum localisation",
+    "i18n integration passes existing axe and offline E2E CI gates"
+  ],
+  "resources": [
+    "https://www.w3.org/WAI/WCAG22/quickref/",
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+  ],
+  "output": "A pull request adding the i18n framework with message catalogs, safe locale negotiation, offline bundled fonts, RTL-ready layout, and CI completeness check.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

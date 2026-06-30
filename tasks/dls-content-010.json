@@ -1,0 +1,33 @@
+{
+  "id": "dls-content-010",
+  "title": "Glossary of plain-language terms (jargon to simple definitions), wired to readability gate",
+  "project": "digital-literacy-seniors",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["digital-literacy", "older-adults", "education", "accessibility", "plain-language"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "Plain language is central to the project's accessibility for older adults; the readability CI gate enforces a Grade-8 hard ceiling on all learner text. The glossary collects all jargon terms appearing in curriculum modules and provides clear, respectful, jargon-free definitions. It is also linked from the CI readability gate so automated tooling can check coverage: every technical term used in any module must appear in the glossary. Depends on dls-content-005 to have a live example of the content style.",
+  "objective": "Author the plain-language glossary covering all jargon terms used in curriculum modules: a clean, simple definition per term (avoiding new jargon), cross-referenced to the modules where each term appears. Wire the glossary to the CI readability gate so that any jargon term used in a module that lacks a glossary entry causes a CI failure. Glossary itself must pass the readability gate and content review with a distinct approver.",
+  "acceptanceCriteria": [
+    "Glossary covers all jargon/technical terms appearing in curriculum modules through M1 (Device Basics, Getting Online, Communication, Accounts & Passwords, Online-Safety Fundamentals)",
+    "Each entry: term, plain-language definition (no new jargon in the definition), modules where it appears",
+    "Definitions are at ~Grade 6 readability; reviewed and approved by a content reviewer distinct from the author",
+    "CI readability gate updated to cross-check: any technical term used in a module that lacks a glossary entry causes a CI failure",
+    "Glossary renders in the PWA and in print/large-print outputs (dls-feat-008)",
+    "PR-tied review-log entry with reviewer and approver recorded"
+  ],
+  "resources": [
+    "https://www.plainlanguage.gov/",
+    "https://www.w3.org/WAI/WCAG22/quickref/",
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+  ],
+  "output": "A validated CurriculumUnit glossary document plus CI integration ensuring glossary coverage of all jargon terms, with a PR passing all CI gates.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

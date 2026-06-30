@@ -1,0 +1,35 @@
+{
+  "id": "dls-content-006",
+  "title": "Modules: Getting Online + Communication (email, video calls, messaging)",
+  "project": "digital-literacy-seniors",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["digital-literacy", "older-adults", "education", "accessibility", "plain-language", "online-safety"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "The 'Getting Online' and 'Communication' modules form the core of M1 — the everyday-confidence curriculum that most older-adult learners need first. These are medium-risk (practical guidance with real-world consequences if incorrect) but do not require credentialed-expert sign-off. Both modules must be device-/OS-neutral (durable concepts + links to vendor steps), include safe practice activities, and be reviewed by a content reviewer distinct from the author. Depends on dls-content-005 to confirm the authoring pattern works.",
+  "objective": "Author two curriculum units — 'Getting Online' (connecting to the internet, wi-fi basics, browser navigation, staying safe) and 'Communication' (email, video calls, messaging apps) — each with learning objectives, a plain-language teach section, a worked walkthrough, a safe practice activity, an anonymous self-check, a facilitator-guide section, and a 'get help' section. Every claim source-cited; readability at ~Grade 6; device-/OS-specific steps replaced by durable concepts plus links to vendor current docs.",
+  "acceptanceCriteria": [
+    "Two complete CurriculumUnit documents ('Getting Online' and 'Communication') conforming to the dls-data-002 schema with all required fields",
+    "Each unit includes learning objectives, teach section (concept-first, device-neutral), worked walkthrough, safe practice activity (no real credentials entered), anonymous self-check, facilitator guide, and get-help section",
+    "Every factual claim cited to a public-domain or openly-licensed source; no verbatim copying; no third-party logos or agency seals",
+    "Device-/OS-specific steps minimised in favour of durable concepts + links to the vendor's current support pages",
+    "Readability at ~Grade 6; all jargon terms defined in the glossary (dls-content-010) or inline",
+    "reviewedBy and approvedBy are distinct people; PR-tied review-log entry for each unit",
+    "Both units pass axe, readability, and citation CI gates (dls-ci-004)"
+  ],
+  "resources": [
+    "https://consumer.ftc.gov/",
+    "https://www.usa.gov/",
+    "https://www.w3.org/WAI/WCAG22/quickref/",
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+  ],
+  "output": "Two validated CurriculumUnit documents for 'Getting Online' and 'Communication' with source citations, review-log entries, and a PR passing all CI gates.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

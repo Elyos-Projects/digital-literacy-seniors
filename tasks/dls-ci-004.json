@@ -1,0 +1,37 @@
+{
+  "id": "dls-ci-004",
+  "title": "CI gates: lint, type, unit, axe a11y, readability, citation lint, risk-tier/expert gate, no-telemetry+affiliate audit, offline smoke E2E",
+  "project": "digital-literacy-seniors",
+  "type": "code",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["digital-literacy", "older-adults", "accessibility", "software", "ci-cd", "quality"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "All project quality, safety, and accessibility guarantees are enforced by CI — not by convention. The gates must block merge on any critical axe violation, readability over Grade-8, a missing/invalid citation, a high-risk unit without expertSignoff, or an offline E2E failure. The no-telemetry/no-affiliate check must combine a static audit AND a runtime network-interception E2E that fails on any unexpected outbound request, because a static grep alone is not sufficient. Depends on dls-site-003 for a runnable app to test.",
+  "objective": "Wire the full CI gate suite: lint (ESLint/Prettier), TypeScript typecheck, unit tests (Vitest), axe-core/pa11y accessibility scan, automated readability metric (Grade-8 hard ceiling on learner text), citation/provenance lint (rejects missing/malformed sources[]), risk-tier/expert-signoff gate (rejects riskTier:'high' unit without complete expertSignoff), no-telemetry+no-affiliate audit (static grep + Playwright network-interception E2E asserting CSP connect-src 'none'), and offline smoke E2E (Playwright).",
+  "acceptanceCriteria": [
+    "CI fails on any ESLint error, Prettier violation, or TypeScript type error",
+    "CI fails on any critical axe-core or pa11y accessibility violation across all routes",
+    "CI fails if any learner-facing text block exceeds the Grade-8 Flesch-Kincaid ceiling",
+    "CI fails if any curriculum unit is missing required sources[] fields or has malformed citations",
+    "CI fails if any riskTier:'high' curriculum unit lacks a complete expertSignoff block (name/credential/scope/date/prNumber/commitSha) or has notAdviceFraming != true",
+    "CI fails on any unexpected outbound network request detected by Playwright network-interception E2E (not just static grep); CSP connect-src 'none' asserted",
+    "CI fails if static audit finds any telemetry script, analytics tag, PII field, or affiliate/commercial outbound link",
+    "CI fails on offline E2E smoke failure (service worker must serve all core routes without network)",
+    "All gates run in a single pnpm ci command and produce clear failure messages identifying the offending file/unit"
+  ],
+  "resources": [
+    "https://github.com/dequelabs/axe-core",
+    "https://playwright.dev/",
+    "https://vitest.dev/",
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+  ],
+  "output": "A pull request adding the complete CI gate suite (GitHub Actions or equivalent) covering lint/type/unit/a11y/readability/citation/risk-tier/no-telemetry+affiliate/offline gates with clear pass/fail output.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

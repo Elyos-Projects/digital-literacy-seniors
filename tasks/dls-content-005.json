@@ -1,0 +1,34 @@
+{
+  "id": "dls-content-005",
+  "title": "Sample low-risk module: Device Basics (source-cited, plain-language)",
+  "project": "digital-literacy-seniors",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["digital-literacy", "older-adults", "education", "accessibility", "plain-language"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "The 'Device Basics' module is the M0 sample unit that proves the content schema and CI pipeline work end-to-end before higher-risk content is authored. It is a low-risk, foundational module covering practical device concepts for older adults with low digital confidence. Every claim must be traceable to a cited public-domain or openly-licensed source; no verbatim copying; no third-party logos or agency seals. Plain-language at Grade-6 target. Author and approver must be distinct people. Depends on dls-data-002 (schema).",
+  "objective": "Author and review-pass the 'Device Basics' curriculum unit conforming to the CurriculumUnit schema: plain-language learning objectives, a teach section (durable concepts, not OS-specific click-by-click), a worked walkthrough, a safe practice activity (no real credentials entered, on-device only), an anonymous self-check, and a 'get help' section. Every factual claim cited to a public-domain or openly-licensed source. Readability at ~Grade 6. Reviewer and approver are distinct; a PR-tied review-log entry is written.",
+  "acceptanceCriteria": [
+    "Unit conforms to the CurriculumUnit schema defined in dls-data-002 with all required fields populated",
+    "Every factual claim is traceable to a cited source (org/title/url/retrievedDate/sourceLicense) — no verbatim copying, no third-party logos or agency seals",
+    "Plain-language readability at ~Grade 6 (Flesch-Kincaid or equivalent); jargon terms defined in the glossary or inline",
+    "Practice activity uses safe fixtures only; learners are never prompted to enter real passwords, codes, or device credentials; no text is transmitted or stored",
+    "reviewedBy and approvedBy are distinct people; a PR-tied append-only review-log entry records PR#, commit SHA, contentVersion, reviewer, approver, sources checked",
+    "Module renders correctly in the PWA skeleton (dls-site-003) and passes axe and readability CI gates (dls-ci-004)"
+  ],
+  "resources": [
+    "https://consumer.ftc.gov/",
+    "https://www.usa.gov/",
+    "https://www.w3.org/WAI/WCAG22/quickref/",
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+  ],
+  "output": "A validated CurriculumUnit document for 'Device Basics' with all schema fields, source citations, review-log entry, and a PR that passes the CI gate suite.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "dls-content-015",
+  "title": "Module: Health & Government Services Online (telehealth/portals, not medical advice)",
+  "project": "digital-literacy-seniors",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["digital-literacy", "older-adults", "health-literacy", "online-safety", "consumer-protection", "education"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Older adults increasingly use telehealth portals, government benefit portals (Medicare, Social Security), and official health information websites, but misinformation and phishing in the health/government space can cause serious real-world harm. This module is classified high risk and CANNOT merge or ship without a complete expertSignoff from a licensed clinician or qualified health-literacy professional secured in dls-expert-014. Content must stay orientation-level — how to navigate these services safely — and must never constitute medical advice. Depends on dls-data-011 and dls-expert-014.",
+  "objective": "Author the 'Health & Government Services Online' curriculum unit covering: navigating official health and government portals safely, recognising legitimate vs phishing health/government communications, telehealth basics, finding official government benefit information, and what to do if something seems wrong. Orientation-level literacy/navigation only — not medical or legal advice. 'Not a substitute for a healthcare professional or official agency guidance' framing mandatory. Links to official reporting channels via dls-data-011. Cannot merge without complete expertSignoff.",
+  "acceptanceCriteria": [
+    "Module covers safe navigation of health portals (e.g. patient portals, telehealth), government services portals, recognising phishing attempts targeting health/government users, and what to do if something seems wrong",
+    "Strictly orientation-level: no medical, legal, or benefits advice; no interpretation of health results or entitlement decisions",
+    "Carries explicit 'informational only — not a substitute for a healthcare professional or official agency guidance' framing (notAdviceFraming: true)",
+    "Complete expertSignoff recorded (name, credential, scope, date, prNumber, commitSha) from a licensed clinician or qualified health-literacy professional before merge",
+    "Links to official reporting channels from the dls-data-011 data layer where applicable",
+    "Every factual claim cited to a public-domain or openly-licensed source; no verbatim copying; no third-party logos or agency seals",
+    "reviewedBy and approvedBy are distinct people; PR-tied review-log entry; passes all CI gates including risk-tier gate",
+    "Readability at ~Grade 6; jargon defined in the glossary"
+  ],
+  "resources": [
+    "https://www.medicare.gov/",
+    "https://www.ssa.gov/",
+    "https://www.healthit.gov/",
+    "https://consumer.ftc.gov/",
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+  ],
+  "output": "A validated high-risk CurriculumUnit document for 'Health & Government Services Online' with complete expert sign-off, PR-tied review-log, and a PR that passes all CI gates including the risk-tier gate.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

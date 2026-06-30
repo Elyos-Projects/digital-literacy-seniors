@@ -1,0 +1,35 @@
+{
+  "id": "dls-a11y-009",
+  "title": "WCAG 2.2 AA hardening + senior-usability checklist + manual assistive-tech audit",
+  "project": "digital-literacy-seniors",
+  "type": "code",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["accessibility", "older-adults", "digital-literacy", "software", "senior-usability"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Older adults are the primary learners; many have low vision, hearing loss, reduced dexterity/tremor, and mild cognitive change. WCAG 2.2 AA is the baseline, but not sufficient on its own. The project mandates a senior-usability layer: large default type, high contrast, generous target size and spacing, persistent text-size/contrast control, reduced-motion, glossary coverage, print/large-print fidelity. A manual AT audit across the full support matrix must be signed off by a qualified accessibility reviewer before M1 exits. Depends on dls-site-003 and dls-feat-008.",
+  "objective": "Harden the PWA to WCAG 2.2 AA across all flows; implement and document the senior-usability checklist (type scale, contrast, tap targets, text-size/contrast control, reduced-motion, glossary coverage, print fidelity); perform and document a full manual assistive-technology audit across the support matrix (NVDA+Firefox/Win, JAWS+Chrome/Win, VoiceOver+Safari/macOS+iOS, TalkBack+Chrome/Android, keyboard-only per desktop browser); achieve 0 critical axe issues.",
+  "acceptanceCriteria": [
+    "Automated axe-core and pa11y scans return 0 critical issues across all learner flows and routes",
+    "Manual AT audit completed and documented across the full support matrix: NVDA+Firefox/Win, JAWS+Chrome/Win, VoiceOver+Safari/macOS, VoiceOver+Safari/iOS, TalkBack+Chrome/Android, keyboard-only on Chrome/Win, Firefox/Win, and Safari/macOS",
+    "AT audit signed off by a qualified accessibility reviewer (daily AT user preferred)",
+    "Senior-usability checklist passed and documented: large default type (>= 18px/1.125rem base), WCAG AA contrast for all text, touch/click targets >= 44x44px with adequate spacing, persistent text-size and contrast-mode controls, prefers-reduced-motion respected across all animations",
+    "Glossary coverage verified: all jargon terms in learner-facing text are linked to glossary entries",
+    "Print and large-print output fidelity verified: correct heading order, alt text, readable font sizes in print",
+    "All accessibility fixes submitted as a PR that passes CI gates"
+  ],
+  "resources": [
+    "https://www.w3.org/WAI/WCAG22/quickref/",
+    "https://www.w3.org/WAI/standards-guidelines/wcag/",
+    "https://github.com/dequelabs/axe-core",
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+  ],
+  "output": "A pull request with WCAG 2.2 AA fixes, senior-usability implementation, and a documented manual AT audit report signed off by a qualified accessibility reviewer, with 0 critical axe issues.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "dls-data-002",
+  "title": "Curriculum-unit schema + provenance/review-log + risk-tier/expert-signoff fields",
+  "project": "digital-literacy-seniors",
+  "type": "data",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["digital-literacy", "older-adults", "data", "accessibility", "content-engineering"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "digital-literacy-seniors is an open, accessible curriculum for older adults. Every curriculum unit — lessons, walkthrough, practice activity, facilitator guide — must conform to a versioned schema that mandates source citations, review provenance, readability metadata, and (for high-risk modules) a complete credentialed-expert sign-off. Without this schema, no content can be authored or CI-validated. Format follows ADR #1 (dls-arch-001), which must land first; the schema is provisional/format-agnostic until that decision is recorded.",
+  "objective": "Define and publish the canonical CurriculumUnit schema covering all required fields: id, localised title, audience tags, riskTier, objectives, sections (intro/teach/walkthrough/redFlags/practice/selfCheck/getHelp), optional reportingLinks ref, notAdviceFraming flag, sources (org/title/url/retrievedDate/sourceLicense), reviewStatus, reviewedBy, approvedBy (must differ), optional expertSignoff (name/credential/scope/date/prNumber/commitSha), reviewLogRef, lastReviewed, lang, variant, contentLicense, contentVersion. Include build-time validation rules enforced in CI.",
+  "acceptanceCriteria": [
+    "Schema captures all required fields: id, localised title, audience[], riskTier, objectives[], sections, optional reportingLinks, notAdviceFraming, sources[] (org/title/url/retrievedDate/sourceLicense), reviewStatus, reviewedBy, approvedBy, optional expertSignoff (name/credential/scope/date/prNumber/commitSha), reviewLogRef, lastReviewed, lang, variant, contentLicense, contentVersion",
+    "Build-time validation rejects a unit where approvedBy == reviewedBy (no self-approval)",
+    "Build-time validation rejects a riskTier:'high' unit that lacks a complete expertSignoff block or has notAdviceFraming != true",
+    "Build-time validation rejects a unit missing required citation fields in sources[]",
+    "Format is consistent with ADR #1 decision (schema lands after dls-arch-001 is resolved)",
+    "Schema documented with field-level comments and a worked example valid unit"
+  ],
+  "resources": [
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md",
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/TASKS.md"
+  ],
+  "output": "A schema definition file (TypeScript type + JSON Schema or equivalent per ADR #1) for CurriculumUnit, plus build-time validation logic and a worked example valid unit.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

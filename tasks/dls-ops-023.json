@@ -1,0 +1,30 @@
+{
+  "id": "dls-ops-023",
+  "title": "Outcomes self-report process + content and reporting-link re-review cadence",
+  "project": "digital-literacy-seniors",
+  "type": "maintenance",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["digital-literacy", "older-adults", "outcomes", "maintenance", "community-engagement", "privacy"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "Since the project collects no telemetry, all outcomes (learner reach, confidence/scam-recognition gains) are tracked via privacy-preserving facilitator self-report. Reporting-link freshness is especially critical — these links are the most safety-sensitive, fastest-changing facts in the curriculum. This task establishes the self-report template, the rolling outcomes record, and the re-review cadence so the curriculum does not become stale or dangerous. Depends on dls-partner-020 (named partner to report from).",
+  "objective": "Define and document the outcomes self-report process and content re-review cadence. Produce: (1) a standard facilitator self-report template; (2) a rolling outcomes record format covering the 12-month window; (3) a content re-review cadence policy (annual or on guidance change for general content; shorter cadence for reporting links; high modules re-confirmed by expert); (4) a stale-unit flagging mechanism using lastReviewed dates in CI.",
+  "acceptanceCriteria": [
+    "Facilitator self-report template documented with standard fields: partner name, period (start/end), setting(s), distinct learners reached (confirmed, separate from estimates), estimated additional reach (flagged as estimate), region(s)/language(s), de-dup notes, optional anonymous aggregate pre/post results, free-text outcomes note",
+    "Rolling 12-month outcomes record format defined; learners counted once per period per facilitator; de-duplication protocol documented for multi-partner overlap",
+    "Content re-review cadence policy documented: general content reviewed at least annually or on any change to official guidance; reporting links re-verified on a shorter cadence (recommended quarterly); high-risk modules re-confirmed by the relevant expert on the re-review cycle",
+    "Stale-unit flagging mechanism added to CI: units where lastReviewed exceeds the cadence threshold generate a warning or failure, flagging them for re-review",
+    "Process committed to the repository and communicated to the steward and partner"
+  ],
+  "resources": [
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+  ],
+  "output": "A document defining the facilitator self-report template, rolling outcomes record, content re-review cadence policy, and stale-unit flagging mechanism, committed to the repository.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

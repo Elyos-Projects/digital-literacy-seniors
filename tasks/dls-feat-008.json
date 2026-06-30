@@ -1,0 +1,33 @@
+{
+  "id": "dls-feat-008",
+  "title": "Multi-format pipeline: facilitator guide + slide deck + print + large-print per module",
+  "project": "digital-literacy-seniors",
+  "type": "code",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["digital-literacy", "older-adults", "accessibility", "software", "content-engineering", "multi-format"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "A core design principle of digital-literacy-seniors is that a single authoritative source unit generates multiple output formats: accessible web, print-friendly PDF handout, large-print profile, facilitator slide deck, and plain-language variant. Many older-adult learners and facilitators rely on printed materials; large-print and accessible PDF are not afterthoughts. All outputs must be content-faithful to the schema source and must pass the a11y and readability CI gates. Depends on dls-site-003 (PWA skeleton) and dls-data-002 (schema).",
+  "objective": "Build the multi-format build pipeline that transforms a single CurriculumUnit source into: (1) accessible web output (already in PWA); (2) print-friendly PDF/print CSS handout; (3) large-print profile (enlarged type, high contrast, generous spacing); (4) facilitator slide deck per module. All outputs must be content-faithful to the schema source, accessible, and pass CI readability/a11y gates. The pipeline is triggered per-module from the schema.",
+  "acceptanceCriteria": [
+    "A single CurriculumUnit source file generates all four outputs: accessible web, print-friendly handout, large-print profile, and facilitator slide deck",
+    "Print and large-print outputs are accessible PDFs or print CSS with proper heading structure, alt text, and correct reading order",
+    "Large-print profile: base font >= 24pt, high contrast, generous line-height and margins, single-column layout",
+    "Facilitator slide deck per module includes objectives, key teaching points, activity prompts, and timing notes",
+    "All generated outputs are content-faithful to the schema source (no paraphrasing or content loss in the pipeline)",
+    "All outputs pass automated readability and axe/pa11y CI gates",
+    "Pipeline integrates with the pnpm build command and runs in CI"
+  ],
+  "resources": [
+    "https://www.w3.org/WAI/WCAG22/quickref/",
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+  ],
+  "output": "A pull request adding the multi-format build pipeline producing accessible web, print PDF, large-print, and facilitator slide deck outputs from a single CurriculumUnit source, with CI integration.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

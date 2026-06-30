@@ -1,0 +1,37 @@
+{
+  "id": "dls-content-007",
+  "title": "Modules: Accounts & Passwords + Online-Safety Fundamentals (updates, privacy settings)",
+  "project": "digital-literacy-seniors",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["digital-literacy", "older-adults", "education", "accessibility", "online-safety", "plain-language"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "The 'Accounts & Passwords' and 'Online-Safety Fundamentals' modules are core M1 content that teach durable security concepts product-neutrally. 'Accounts & Passwords' must teach strong/unique passwords and the idea of a password manager and 2FA without naming any vendor, and must never instruct learners to share codes or passwords with anyone. 'Online-Safety Fundamentals' covers software updates, privacy settings, and recognising unsafe situations. Both are medium-risk and require distinct author and approver. Depends on dls-content-005 to confirm the authoring pattern.",
+  "objective": "Author two curriculum units — 'Accounts & Passwords' (creating and managing accounts, strong/unique passwords, the concept of a password manager, the concept of 2FA — product-neutral, no vendor named) and 'Online-Safety Fundamentals' (software updates, privacy settings, recognising unsafe situations). Each unit: learning objectives, plain-language teach section, walkthrough, safe practice activity (no real credentials entered), anonymous self-check, facilitator guide, get-help section. Every claim source-cited; readability ~Grade 6; no instruction to share codes or passwords with anyone.",
+  "acceptanceCriteria": [
+    "Two complete CurriculumUnit documents ('Accounts & Passwords' and 'Online-Safety Fundamentals') conforming to the dls-data-002 schema",
+    "'Accounts & Passwords' teaches durable security concepts (strong/unique passwords, idea of a password manager, idea of 2FA) product-neutrally — no named vendor; explicitly teaches that codes and passwords must never be shared with anyone",
+    "Each unit includes objectives, teach section, walkthrough, safe practice activity (no real credentials entered), anonymous self-check, facilitator guide, and get-help section",
+    "Device-/OS-specific steps replaced by durable concepts plus links to vendor current steps where needed",
+    "Every factual claim cited to a public-domain or openly-licensed source; no verbatim copying; no third-party logos or agency seals",
+    "Readability at ~Grade 6; jargon defined in the glossary or inline",
+    "reviewedBy and approvedBy are distinct people; PR-tied review-log entry for each unit",
+    "Both units pass axe, readability, and citation CI gates"
+  ],
+  "resources": [
+    "https://consumer.ftc.gov/",
+    "https://www.cisa.gov/",
+    "https://www.usa.gov/",
+    "https://www.w3.org/WAI/WCAG22/quickref/",
+    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+  ],
+  "output": "Two validated CurriculumUnit documents for 'Accounts & Passwords' and 'Online-Safety Fundamentals' with source citations, review-log entries, and a PR passing all CI gates.",
+  "requestor": "TBD",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}
