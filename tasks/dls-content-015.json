@@ -28,7 +28,7 @@
     "https://www.ssa.gov/",
     "https://www.healthit.gov/",
     "https://consumer.ftc.gov/",
-    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+    "https://github.com/Hee-Lee-Oss-Projects/digital-literacy-seniors/blob/main/PLAN.md"
   ],
   "output": "A validated high-risk CurriculumUnit document for 'Health & Government Services Online' with complete expert sign-off, PR-tied review-log, and a PR that passes all CI gates including the risk-tier gate.",
   "requestor": "TBD",

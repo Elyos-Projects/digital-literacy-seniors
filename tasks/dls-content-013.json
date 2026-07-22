@@ -27,7 +27,7 @@
     "https://consumer.ftc.gov/",
     "https://www.consumerfinance.gov/",
     "https://www.usa.gov/",
-    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+    "https://github.com/Hee-Lee-Oss-Projects/digital-literacy-seniors/blob/main/PLAN.md"
   ],
   "output": "A validated high-risk CurriculumUnit document for 'Money & Shopping Online Safely' with complete AFC expertSignoff, PR-tied review-log, and a PR that passes all CI gates including the risk-tier gate.",
   "requestor": "TBD",

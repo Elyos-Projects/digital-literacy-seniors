@@ -25,7 +25,7 @@
   "resources": [
     "https://web.dev/progressive-web-apps/",
     "https://www.w3.org/WAI/WCAG22/quickref/",
-    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+    "https://github.com/Hee-Lee-Oss-Projects/digital-literacy-seniors/blob/main/PLAN.md"
   ],
   "output": "A pull request configuring and verifying the production deployment with HTTPS, versioned cache, non-dismissible safety-correction refresh path, disclaimer, attribution, and branding terms.",
   "requestor": "TBD",

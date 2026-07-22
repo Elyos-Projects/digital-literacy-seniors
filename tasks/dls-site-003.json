@@ -24,7 +24,7 @@
   "resources": [
     "https://www.w3.org/WAI/WCAG22/quickref/",
     "https://web.dev/progressive-web-apps/",
-    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+    "https://github.com/Hee-Lee-Oss-Projects/digital-literacy-seniors/blob/main/PLAN.md"
   ],
   "output": "A pull request adding the installable offline PWA skeleton with senior-usability defaults, service worker, web app manifest, CSP, and a passing axe smoke test.",
   "requestor": "TBD",

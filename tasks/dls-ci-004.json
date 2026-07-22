@@ -28,7 +28,7 @@
     "https://github.com/dequelabs/axe-core",
     "https://playwright.dev/",
     "https://vitest.dev/",
-    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+    "https://github.com/Hee-Lee-Oss-Projects/digital-literacy-seniors/blob/main/PLAN.md"
   ],
   "output": "A pull request adding the complete CI gate suite (GitHub Actions or equivalent) covering lint/type/unit/a11y/readability/citation/risk-tier/no-telemetry+affiliate/offline gates with clear pass/fail output.",
   "requestor": "TBD",

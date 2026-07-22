@@ -125,7 +125,7 @@ No existing resource is simultaneously **(a) openly licensed (CC-BY, truly forka
 
 ## 7. Parallel & perpendicular spin-offs
 
-**Reusable engine (the highest-leverage extraction):** a **"how-to-guide engine with currency-tracking"** — the content schema + multi-format build (web/print/large-print/slides) + readability gate + citation/provenance lint + **the currency layer (`uiSurfaces`, dated vendor links, CI link-check, staleness flags) + jurisdiction-keyed data layer**. This is a generic *accessible, openly-licensed, expert-gated, currency-tracked civic how-to platform* — not senior-specific. Most Elyos public-good content projects need exactly this.
+**Reusable engine (the highest-leverage extraction):** a **"how-to-guide engine with currency-tracking"** — the content schema + multi-format build (web/print/large-print/slides) + readability gate + citation/provenance lint + **the currency layer (`uiSurfaces`, dated vendor links, CI link-check, staleness flags) + jurisdiction-keyed data layer**. This is a generic *accessible, openly-licensed, expert-gated, currency-tracked civic how-to platform* — not senior-specific. Most Hee-Lee Oss public-good content projects need exactly this.
 
 **Direct ties to sibling projects:**
 - **media-literacy-curriculum** — shares scam/disinformation overlap (impersonation, fake-news, deepfakes), the same readability/a11y/citation gates, and the same expert-gate pattern; scam fixtures and "spot the red flag" pedagogy transfer.

@@ -24,7 +24,7 @@
   "resources": [
     "https://www.plainlanguage.gov/",
     "https://www.w3.org/WAI/WCAG22/quickref/",
-    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+    "https://github.com/Hee-Lee-Oss-Projects/digital-literacy-seniors/blob/main/PLAN.md"
   ],
   "output": "A validated CurriculumUnit glossary document plus CI integration ensuring glossary coverage of all jargon terms, with a PR passing all CI gates.",
   "requestor": "TBD",

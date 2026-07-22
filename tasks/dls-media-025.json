@@ -24,7 +24,7 @@
   "resources": [
     "https://www.w3.org/WAI/WCAG22/quickref/",
     "https://www.w3.org/TR/webvtt1/",
-    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+    "https://github.com/Hee-Lee-Oss-Projects/digital-literacy-seniors/blob/main/PLAN.md"
   ],
   "output": "A design spec for video hosting/player integration plus produced, captioned video lessons for at least 2 modules meeting accessibility and zero-telemetry requirements.",
   "requestor": "TBD",

@@ -22,8 +22,8 @@
     "Schema documented with field-level comments and a worked example valid unit"
   ],
   "resources": [
-    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md",
-    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/TASKS.md"
+    "https://github.com/Hee-Lee-Oss-Projects/digital-literacy-seniors/blob/main/PLAN.md",
+    "https://github.com/Hee-Lee-Oss-Projects/digital-literacy-seniors/blob/main/TASKS.md"
   ],
   "output": "A schema definition file (TypeScript type + JSON Schema or equivalent per ADR #1) for CurriculumUnit, plus build-time validation logic and a worked example valid unit.",
   "requestor": "TBD",

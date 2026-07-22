@@ -28,7 +28,7 @@
     "https://www.cisa.gov/",
     "https://www.usa.gov/",
     "https://www.w3.org/WAI/WCAG22/quickref/",
-    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+    "https://github.com/Hee-Lee-Oss-Projects/digital-literacy-seniors/blob/main/PLAN.md"
   ],
   "output": "Two validated CurriculumUnit documents for 'Accounts & Passwords' and 'Online-Safety Fundamentals' with source citations, review-log entries, and a PR passing all CI gates.",
   "requestor": "TBD",

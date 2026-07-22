@@ -22,7 +22,7 @@
     "Audit report produced: date, packages reviewed, issues found, actions taken, remaining open issues with justification"
   ],
   "resources": [
-    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+    "https://github.com/Hee-Lee-Oss-Projects/digital-literacy-seniors/blob/main/PLAN.md"
   ],
   "output": "A pull request updating the dependency lockfile, applying SRI where applicable, and including an audit report, with CI passing.",
   "requestor": "TBD",

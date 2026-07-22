@@ -23,7 +23,7 @@
   "resources": [
     "https://consumer.ftc.gov/",
     "https://www.usa.gov/",
-    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+    "https://github.com/Hee-Lee-Oss-Projects/digital-literacy-seniors/blob/main/PLAN.md"
   ],
   "output": "One or more validated CurriculumUnit documents for the caregiver-tailored track, with source citations and review-log entries, in a PR passing CI gates.",
   "requestor": "TBD",

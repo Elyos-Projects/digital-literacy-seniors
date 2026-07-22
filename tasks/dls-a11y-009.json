@@ -26,7 +26,7 @@
     "https://www.w3.org/WAI/WCAG22/quickref/",
     "https://www.w3.org/WAI/standards-guidelines/wcag/",
     "https://github.com/dequelabs/axe-core",
-    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+    "https://github.com/Hee-Lee-Oss-Projects/digital-literacy-seniors/blob/main/PLAN.md"
   ],
   "output": "A pull request with WCAG 2.2 AA fixes, senior-usability implementation, and a documented manual AT audit report signed off by a qualified accessibility reviewer, with 0 critical axe issues.",
   "requestor": "TBD",

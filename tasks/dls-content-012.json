@@ -27,7 +27,7 @@
     "https://consumer.ftc.gov/",
     "https://www.ic3.gov/",
     "https://www.cisa.gov/",
-    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+    "https://github.com/Hee-Lee-Oss-Projects/digital-literacy-seniors/blob/main/PLAN.md"
   ],
   "output": "A validated high-risk CurriculumUnit document for 'Scam & Fraud Awareness' with complete expertSignoff, PR-tied review-log, original fictional fixtures, and a PR that passes all CI gates including the risk-tier gate.",
   "requestor": "TBD",

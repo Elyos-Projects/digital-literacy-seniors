@@ -22,7 +22,7 @@
     "PR-tied review-log entry for each locale/variant"
   ],
   "resources": [
-    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+    "https://github.com/Hee-Lee-Oss-Projects/digital-literacy-seniors/blob/main/PLAN.md"
   ],
   "output": "Pull requests adding partner-driven additional locales and/or easy-read module variants, each with safety-accuracy review sign-off and passing CI gates.",
   "requestor": "TBD",

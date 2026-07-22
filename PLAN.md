@@ -24,7 +24,7 @@ money, and health/government modules, each routed through a **mandatory credenti
 review gate** before it can ship, and each framed as *informational, not a substitute for
 professional advice, care, or law-enforcement guidance.*
 
-**Risk posture (read this first).** Elyos classifies the project as **medium risk-tier** overall,
+**Risk posture (read this first).** Hee-Lee Oss classifies the project as **medium risk-tier** overall,
 and we honour that for the general device/internet modules. **But three module families —
 scam/fraud awareness, money & shopping online, and health/government services online — are
 treated as `high` risk** and **cannot ship without credentialed-expert sign-off** (a
@@ -534,7 +534,7 @@ language(s). Until a partner is secured, (6) is **outstanding**.
 
 **"Publicly Shipped (no partner)" success state.** Criteria (1)–(5) can be met without a partner.
 If, by a **decision point 6 months after the M3 build is production-ready**, no partner is secured,
-the steward + Elyos governance may declare **"Publicly Shipped (generic public good)"** — deployed,
+the steward + Hee-Lee Oss governance may declare **"Publicly Shipped (generic public good)"** — deployed,
 announced, and distributed directly and via community channels, outcomes tracked by best-effort
 self-report. This is a recognised, honest success state; a later partner endorsement *upgrades*
 the status rather than gating launch.
@@ -606,7 +606,7 @@ secured** (start in parallel from M1).
 ## Work breakdown
 
 The itemized, schema-mapped backlog lives in **TASKS.md**, organised by the M0–M4 milestones above.
-Each task maps to an Elyos Task JSON (see schema), is sized, risk-tagged, names a reviewer, and
+Each task maps to a Hee-Lee Oss Task JSON (see schema), is sized, risk-tagged, names a reviewer, and
 ships with `verifiedNeed = false` / `requestor = "TBD"` until a partner is secured. TASKS.md also
 includes acceptance criteria for the key tasks per milestone, milestone Definitions of Done, a
 backlog, and a complete example Task JSON.
@@ -627,7 +627,7 @@ backlog, and a complete example Task JSON.
   outcomes tracking.
 - **Partner / requestor: TO BE SECURED** — a named library/senior-centre/AAA-type body confirming
   need, segment, region, language, and ultimately endorsing/adopting.
-- **Elyos governance/board:** arbitrates edge cases and the medium-vs-high risk-tier calls per the
+- **Hee-Lee Oss governance/board:** arbitrates edge cases and the medium-vs-high risk-tier calls per the
   good-deed definition.
 
 ## Dependencies & integrations
@@ -639,7 +639,7 @@ backlog, and a complete example Task JSON.
   library, client PDF/print, readability metric library, test stack (Vitest, Playwright,
   axe-core/pa11y).
 - **Hosting:** static host (GitHub Pages / Netlify / Cloudflare Pages) — no app server.
-- **Elyos pieces:** Task schema (`packages/schema`), CLI workspace prep / PR flow (donated lane),
+- **Hee-Lee Oss pieces:** Task schema (`packages/schema`), CLI workspace prep / PR flow (donated lane),
   good-deed definition & risk-tier governance, expert sign-off process.
 - **Human/expert dependency (gating, non-software):** the **credentialed expert reviewers** and a
   **partner org** are the critical-path non-code dependencies. Secure early via **institutional
@@ -676,7 +676,7 @@ population** — the content itself must not become an attack vector.
 
 **Controls.**
 - **No secrets** in the app; nothing to leak (no API keys/tokens/credentials in code, logs, or
-  receipts, per Elyos rule). Static hosting only.
+  receipts, per Hee-Lee Oss rule). Static hosting only.
 - **No telemetry / no PII / no affiliate links:** defense in depth — (1) strict CSP with
   **`connect-src 'none'`** plus locked-down `script-src`/`img-src`/`font-src 'self'`; (2) a
   **runtime network-interception E2E** that exercises every learner flow and **fails the build on
@@ -726,7 +726,7 @@ not scope creep (they stay in the backlog / sibling projects).
   citation/provenance lint + **the currency layer (`uiSurfaces`, dated vendor links, CI
   link-checking, staleness flags) + jurisdiction-keyed data layer** is a generic *accessible,
   openly-licensed, expert-gated, currency-tracked civic how-to platform* — not senior-specific. Most
-  Elyos public-good content projects need exactly this.
+  Hee-Lee Oss public-good content projects need exactly this.
 - **Ties to sibling projects:** **media-literacy-curriculum** (scam/disinformation overlap —
   impersonation, deepfakes; shares the readability/a11y/citation/expert-gate pattern and the
   fixtures); **know-your-rights** (same high-risk "not advice" + jurisdiction-keyed-data +
@@ -786,10 +786,10 @@ not scope creep (they stay in the backlog / sibling projects).
 
 ## References
 
-- Elyos work rules — `C:\code\elyos\CLAUDE.md`
-- Good-deed definition & risk tiers — `C:\code\elyos\docs\good-deed-definition.md`
-- Task schema — `C:\code\elyos\packages\schema\src\schemas.ts`
-- Portfolio roadmap (project entry: Track 6, `digital-literacy-seniors`) — `C:\code\elyos\planning\ROADMAP.md`
+- Hee-Lee Oss work rules — `C:\code\hee-lee-oss\CLAUDE.md`
+- Good-deed definition & risk tiers — `C:\code\hee-lee-oss\docs\good-deed-definition.md`
+- Task schema — `C:\code\hee-lee-oss\packages\schema\src\schemas.ts`
+- Portfolio roadmap (project entry: Track 6, `digital-literacy-seniors`) — `C:\code\hee-lee-oss\planning\ROADMAP.md`
 - Planning spec — `PLAN_SPEC.md`
 - Authoritative content sources (licence-checked per use): FTC / consumer.ftc.gov, FBI IC3, CISA,
   CFPB/FDIC, USA.gov, Medicare.gov (US-gov, public domain); AARP, Age UK, Get Safe Online, eSafety,
@@ -891,7 +891,7 @@ the priority jurisdiction and first locale; commission the one-time legal review
 fixture/citation stance. Tracked in *Open questions* and as TASKS `dls-expert-014` and
 `dls-partner-020`.
 
-**Status:** Draft v0.2.0 — competitive analysis merged; ready for maintainer and Elyos-governance review.
+**Status:** Draft v0.2.0 — competitive analysis merged; ready for maintainer and Hee-Lee Oss-governance review.
 
 ## Changelog — v0.2 (analysis merged)
 

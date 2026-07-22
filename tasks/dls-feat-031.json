@@ -25,7 +25,7 @@
     "https://developer.chrome.com/docs/android/trusted-web-activity/",
     "https://capacitorjs.com/",
     "https://www.w3.org/WAI/WCAG22/quickref/",
-    "https://github.com/Elyos-Projects/digital-literacy-seniors/blob/main/PLAN.md"
+    "https://github.com/Hee-Lee-Oss-Projects/digital-literacy-seniors/blob/main/PLAN.md"
   ],
   "output": "A pull request adding TWA and Capacitor wrappers for native app-store distribution, preserving all zero-telemetry and offline guarantees, with CI passing.",
   "requestor": "TBD",

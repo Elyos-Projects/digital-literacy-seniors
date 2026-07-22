@@ -20,9 +20,9 @@
     "Decisions are consistent with the project guardrails (zero telemetry/PII, no affiliate links, paraphrase+cite, high-risk expert gate)"
   ],
   "resources": [
-    "C:\\code\\elyos\\planning\\projects\\digital-literacy-seniors\\PLAN.md",
-    "C:\\code\\elyos\\packages\\schema\\src\\schemas.ts",
-    "C:\\code\\elyos\\docs\\good-deed-definition.md",
+    "C:\\code\\hee-lee-oss\\planning\\projects\\digital-literacy-seniors\\PLAN.md",
+    "C:\\code\\hee-lee-oss\\packages\\schema\\src\\schemas.ts",
+    "C:\\code\\hee-lee-oss\\docs\\good-deed-definition.md",
     "https://www.w3.org/WAI/WCAG22/quickref/"
   ],
   "output": "A design-spec document recording the M0 architecture decision records (ADRs) with rationale, trade-offs, and guardrail-impact notes, content format decided first.",
