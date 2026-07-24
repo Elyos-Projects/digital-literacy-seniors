@@ -6,7 +6,7 @@
 
 **Definition of shipped:** curriculum that: (1) passes WCAG 2.2 AA + senior-usability + readability gates, (2) ships only source-cited, review-passed content within scope, (3) has **credentialed-expert sign-off on every high-risk module**, (4) collects **no PII/telemetry and carries no affiliate links**, (
 
-This is an **Hee-Lee Oss** good-deed project. Contributors pull a task, do it with their own coding agent, and open a PR. Platform: https://github.com/jdev1977/hee-lee-oss
+This is a **Hee-Lee Oss** good-deed project. Contributors pull a task, do it with their own coding agent, and open a PR. Get started: https://github.com/Hee-Lee-Oss-Projects/hee-lee-oss-downloads
 
 ## Plan
 - [PLAN.md](./PLAN.md) — robust enterprise plan (vision, architecture, roadmap, risks; includes an applied-improvements appendix + review sign-off)
