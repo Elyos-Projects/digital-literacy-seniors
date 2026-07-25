@@ -6,7 +6,7 @@
 
 **Definition of shipped:** curriculum that: (1) passes WCAG 2.2 AA + senior-usability + readability gates, (2) ships only source-cited, review-passed content within scope, (3) has **credentialed-expert sign-off on every high-risk module**, (4) collects **no PII/telemetry and carries no affiliate links**, (
 
-This is a **Hee-Lee Oss** good-deed project. Contributors pull a task, do it with their own coding agent, and open a PR. Get started: https://github.com/Hee-Lee-Oss-Projects/hee-lee-oss-downloads
+This is a **Hee-Lee Oss** good-deed project. Contributors pull a task, do it with their own coding agent, and open a PR. Get started: https://github.com/HeeLeeOss/hee-lee-oss-downloads
 
 ## Plan
 - [PLAN.md](./PLAN.md) — robust enterprise plan (vision, architecture, roadmap, risks; includes an applied-improvements appendix + review sign-off)
@@ -16,7 +16,7 @@ This is a **Hee-Lee Oss** good-deed project. Contributors pull a task, do it wit
 ## Contribute
 ```bash
 hee-lee-oss browse
-hee-lee-oss next --repo Hee-Lee-Oss-Projects/digital-literacy-seniors --no-fork
+hee-lee-oss next --repo HeeLeeOss/digital-literacy-seniors --no-fork
 ```
 
 ## Licensing & review
